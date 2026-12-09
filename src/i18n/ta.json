@@ -1,0 +1,54 @@
+{
+  "appName": "MAA Ops",
+  "airportName": "சென்னை பன்னாட்டு விமான நிலையம்",
+  "subtitle": "டிஜிட்டல் இரட்டை · ஆஃப்லைன் உருவகப்படுத்துதல்",
+  "loadingModule": "தொகுதி ஏறுகிறது…",
+  "nav": {
+    "overview": "மேலோட்டம்",
+    "scene3d": "3D காட்சி",
+    "flights": "விமானங்கள்",
+    "terminal": "முனையம்",
+    "queues": "வரிசைகள்",
+    "baggage": "பைகள்",
+    "resources": "வளங்கள்",
+    "alerts": "எச்சரிக்கைகள்",
+    "weather": "வானிலை",
+    "settings": "அமைப்புகள்"
+  },
+  "navShort": {
+    "overview": "முகப்பு",
+    "scene3d": "3D",
+    "flights": "விமானம்",
+    "terminal": "முனையம்",
+    "queues": "வரிசை",
+    "baggage": "பைகள்",
+    "resources": "வளம்",
+    "alerts": "எச்சரிக்கை",
+    "weather": "வானிலை",
+    "settings": "அமைப்பு"
+  },
+  "clock": {
+    "play": "உருவகப்படுத்துதலை இயக்கு",
+    "pause": "இடைநிறுத்து",
+    "playShort": "இயக்கு",
+    "pauseShort": "நிறுத்து",
+    "jump0900": "09:00 IST க்கு செல்",
+    "alerts": "எச்சரிக்கை",
+    "openAlerts": "எச்சரிக்கைகளை திற",
+    "openWeather": "வானிலையை திற"
+  },
+  "settings": {
+    "title": "அமைப்புகள்",
+    "theme": "தீம்",
+    "themeDark": "இருண்ட கட்டுப்பாட்டு அறை",
+    "themeLight": "வெளிச்சம்",
+    "graphics": "வரைகலை",
+    "graphicsLow": "குறைவு (தொலைபேசி)",
+    "graphicsMedium": "நடுத்தரம்",
+    "graphicsHigh": "அதிகம்",
+    "language": "மொழி",
+    "languageEn": "ஆங்கிலம்",
+    "languageTa": "தமிழ்",
+    "note": "பெயர்கள் ஆங்கிலம் மற்றும் தமிழுக்கு மாறும். விமானத் தரவு அதே குறியீடுகளில் இருக்கும்."
+  }
+}

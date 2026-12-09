@@ -1,0 +1,90 @@
+[
+  {
+    "id": "CI_T2_01",
+    "kind": "check_in",
+    "label": "T2 Check-in Island A",
+    "terminal": "T2",
+    "locationRef": "T2_L2_Departure_POI_Check_In_01",
+    "openLanes": 8,
+    "serviceRatePerMin": 1.2,
+    "targetWaitMin": 15,
+    "centroid": null
+  },
+  {
+    "id": "CI_T1_01",
+    "kind": "check_in",
+    "label": "T1 Check-in",
+    "terminal": "T1",
+    "locationRef": "T1_L2_Departure_POI_Check_In_01",
+    "openLanes": 6,
+    "serviceRatePerMin": 1.1,
+    "targetWaitMin": 15,
+    "centroid": null
+  },
+  {
+    "id": "CHK_T2_01",
+    "kind": "security",
+    "label": "T2 Security North",
+    "terminal": "T2",
+    "locationRef": "T2_L2_Departure_POI_Security_01",
+    "openLanes": 10,
+    "serviceRatePerMin": 2.5,
+    "targetWaitMin": 15,
+    "centroid": null
+  },
+  {
+    "id": "CHK_T1_01",
+    "kind": "security",
+    "label": "T1 Security",
+    "terminal": "T1",
+    "locationRef": "T1_L2_Departure_POI_Security_01",
+    "openLanes": 6,
+    "serviceRatePerMin": 2.2,
+    "targetWaitMin": 15,
+    "centroid": null
+  },
+  {
+    "id": "IMM_T2_01",
+    "kind": "immigration",
+    "label": "T2 Immigration Arrivals",
+    "terminal": "T2",
+    "locationRef": "T2_L0_Arrival_POI_Immigration_01",
+    "openLanes": 12,
+    "serviceRatePerMin": 1.8,
+    "targetWaitMin": 20,
+    "centroid": null
+  },
+  {
+    "id": "EMI_T2_01",
+    "kind": "emigration",
+    "label": "T2 Emigration",
+    "terminal": "T2",
+    "locationRef": "T2_L2_Departure_POI_Immigration_01",
+    "openLanes": 8,
+    "serviceRatePerMin": 1.6,
+    "targetWaitMin": 15,
+    "centroid": null
+  },
+  {
+    "id": "BD_T2_01",
+    "kind": "bag_drop",
+    "label": "T2 Bag Drop",
+    "terminal": "T2",
+    "locationRef": "T2_L2_Departure_POI_Check_In_02",
+    "openLanes": 4,
+    "serviceRatePerMin": 2,
+    "targetWaitMin": 10,
+    "centroid": null
+  },
+  {
+    "id": "TAXI_01",
+    "kind": "taxi_stand",
+    "label": "Cityside Taxi Stand",
+    "terminal": null,
+    "locationRef": "Site_Landside_Taxi",
+    "openLanes": 5,
+    "serviceRatePerMin": 3,
+    "targetWaitMin": 10,
+    "centroid": null
+  }
+]

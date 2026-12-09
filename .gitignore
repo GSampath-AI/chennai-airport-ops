@@ -1,0 +1,78 @@
+# Dependencies
+node_modules/
+
+# Build / Vite
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & caches
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache/
+.eslintcache
+.turbo/
+
+# Tests
+coverage/
+playwright-report/
+test-results/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Docs / generated inspect output
+docs/glb-node-names.txt
+
+# Blender autosave / backup
+*.blend1
+*.blend2
+
+# Tauri / Rust
+src-tauri/target/
+src-tauri/gen/
+src-tauri/WixTools/
+
+# Android (Capacitor) — also covered by android/.gitignore
+android/.gradle/
+android/build/
+android/app/build/
+android/app/release/
+android/.idea/
+android/local.properties
+android/captures/
+android/.cxx/
+android/.externalNativeBuild/
+
+# iOS (Capacitor) — also covered by ios/.gitignore
+ios/App/Pods/
+ios/App/build/
+ios/App/output/
+ios/DerivedData/
+ios/App/App/public/
+xcuserdata/
+
+# Packaged installers / binaries (keep source icons)
+*.apk
+*.aab
+*.msi
+*.exe
+*.dmg
+*.app
+*.ipa
+*.pdb

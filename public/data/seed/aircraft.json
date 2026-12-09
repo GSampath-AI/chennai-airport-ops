@@ -1,0 +1,2090 @@
+[
+  {
+    "id": "AC_0001",
+    "type": "B788",
+    "registration": "VT-AAA",
+    "airline": "UK",
+    "seats": 242,
+    "initialStandId": "Stand_T1_Bay_25",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0002",
+    "type": "A321",
+    "registration": "VT-BDH",
+    "airline": "IX",
+    "seats": 220,
+    "initialStandId": "Stand_T1_Bay_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0003",
+    "type": "B738",
+    "registration": "VT-CGO",
+    "airline": "AI",
+    "seats": 189,
+    "initialStandId": "Stand_Est_06",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0004",
+    "type": "A320",
+    "registration": "VT-DJV",
+    "airline": "6E",
+    "seats": 180,
+    "initialStandId": "Stand_Est_04",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0005",
+    "type": "B738",
+    "registration": "VT-EMC",
+    "airline": "SQ",
+    "seats": 189,
+    "initialStandId": "Stand_T1_Bay_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0006",
+    "type": "A359",
+    "registration": "VT-FPJ",
+    "airline": "QP",
+    "seats": 298,
+    "initialStandId": "Stand_Est_05",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0007",
+    "type": "B738",
+    "registration": "VT-GSQ",
+    "airline": "EK",
+    "seats": 189,
+    "initialStandId": "Stand_Est_06",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0008",
+    "type": "AT72",
+    "registration": "VT-HVX",
+    "airline": "SQ",
+    "seats": 70,
+    "initialStandId": "Stand_Est_16",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0009",
+    "type": "A321",
+    "registration": "VT-IYE",
+    "airline": "6E",
+    "seats": 220,
+    "initialStandId": "Stand_Est_15",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0010",
+    "type": "A321",
+    "registration": "VT-JBL",
+    "airline": "QP",
+    "seats": 220,
+    "initialStandId": "Stand_Est_02",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0011",
+    "type": "A320",
+    "registration": "VT-KES",
+    "airline": "AI",
+    "seats": 180,
+    "initialStandId": "Stand_Est_13",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0012",
+    "type": "AT72",
+    "registration": "VT-LHZ",
+    "airline": "QR",
+    "seats": 70,
+    "initialStandId": "Stand_T1_Bay_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0013",
+    "type": "B788",
+    "registration": "VT-MKG",
+    "airline": "AI",
+    "seats": 242,
+    "initialStandId": "Stand_T2_Bay_26",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0014",
+    "type": "A359",
+    "registration": "VT-NNN",
+    "airline": "6E",
+    "seats": 298,
+    "initialStandId": "Stand_T2_Bay_27",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0015",
+    "type": "A359",
+    "registration": "VT-OQU",
+    "airline": "SG",
+    "seats": 298,
+    "initialStandId": "Stand_Est_09",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0016",
+    "type": "A320",
+    "registration": "VT-PTB",
+    "airline": "EK",
+    "seats": 180,
+    "initialStandId": "Stand_Est_17",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0017",
+    "type": "A320",
+    "registration": "VT-QWI",
+    "airline": "IX",
+    "seats": 180,
+    "initialStandId": "Stand_Est_03",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0018",
+    "type": "B738",
+    "registration": "VT-RZP",
+    "airline": "AI",
+    "seats": 189,
+    "initialStandId": "Stand_T4_Bay_34",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0019",
+    "type": "AT72",
+    "registration": "VT-SCW",
+    "airline": "QP",
+    "seats": 70,
+    "initialStandId": "Stand_Est_04",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0020",
+    "type": "A320",
+    "registration": "VT-TFD",
+    "airline": "EK",
+    "seats": 180,
+    "initialStandId": "Stand_T1_Bay_21",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0021",
+    "type": "A321",
+    "registration": "VT-UIK",
+    "airline": "IX",
+    "seats": 220,
+    "initialStandId": "Stand_Est_18",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0022",
+    "type": "A320",
+    "registration": "VT-VLR",
+    "airline": "SG",
+    "seats": 180,
+    "initialStandId": "Stand_Est_05",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0023",
+    "type": "B738",
+    "registration": "VT-WOY",
+    "airline": "MH",
+    "seats": 189,
+    "initialStandId": "Stand_T1_Bay_25",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0024",
+    "type": "A359",
+    "registration": "VT-XRF",
+    "airline": "QR",
+    "seats": 298,
+    "initialStandId": "Stand_T1_Bay_24",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0025",
+    "type": "B788",
+    "registration": "VT-YUM",
+    "airline": "UK",
+    "seats": 242,
+    "initialStandId": "Stand_T4_Bay_36",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0026",
+    "type": "AT72",
+    "registration": "VT-ZXT",
+    "airline": "AI",
+    "seats": 70,
+    "initialStandId": "Stand_Est_12",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0027",
+    "type": "A320",
+    "registration": "VT-AAA",
+    "airline": "EK",
+    "seats": 180,
+    "initialStandId": "Stand_Est_18",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0028",
+    "type": "A320",
+    "registration": "VT-BDH",
+    "airline": "EK",
+    "seats": 180,
+    "initialStandId": "Stand_Est_04",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0029",
+    "type": "A359",
+    "registration": "VT-CGO",
+    "airline": "SQ",
+    "seats": 298,
+    "initialStandId": "Stand_T1_Bay_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0030",
+    "type": "B738",
+    "registration": "VT-DJV",
+    "airline": "QP",
+    "seats": 189,
+    "initialStandId": "Stand_Est_10",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0031",
+    "type": "A359",
+    "registration": "VT-EMC",
+    "airline": "SG",
+    "seats": 298,
+    "initialStandId": "Stand_Est_14",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0032",
+    "type": "B788",
+    "registration": "VT-FPJ",
+    "airline": "6E",
+    "seats": 242,
+    "initialStandId": "Stand_Est_06",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0033",
+    "type": "B738",
+    "registration": "VT-GSQ",
+    "airline": "IX",
+    "seats": 189,
+    "initialStandId": "Stand_Est_21",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0034",
+    "type": "A320",
+    "registration": "VT-HVX",
+    "airline": "SQ",
+    "seats": 180,
+    "initialStandId": "Stand_Est_13",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0035",
+    "type": "A321",
+    "registration": "VT-IYE",
+    "airline": "UK",
+    "seats": 220,
+    "initialStandId": "Stand_Est_18",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0036",
+    "type": "A320",
+    "registration": "VT-JBL",
+    "airline": "QP",
+    "seats": 180,
+    "initialStandId": "Stand_T2_Bay_27",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0037",
+    "type": "A321",
+    "registration": "VT-KES",
+    "airline": "6E",
+    "seats": 220,
+    "initialStandId": "Stand_Est_14",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0038",
+    "type": "A321",
+    "registration": "VT-LHZ",
+    "airline": "6E",
+    "seats": 220,
+    "initialStandId": "Stand_Est_13",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0039",
+    "type": "B788",
+    "registration": "VT-MKG",
+    "airline": "EK",
+    "seats": 242,
+    "initialStandId": "Stand_Est_16",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0040",
+    "type": "B738",
+    "registration": "VT-NNN",
+    "airline": "QP",
+    "seats": 189,
+    "initialStandId": "Stand_T2_Bay_27",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0041",
+    "type": "AT72",
+    "registration": "VT-OQU",
+    "airline": "AI",
+    "seats": 70,
+    "initialStandId": "Stand_Est_06",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0042",
+    "type": "A359",
+    "registration": "VT-PTB",
+    "airline": "EK",
+    "seats": 298,
+    "initialStandId": "Stand_Est_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0043",
+    "type": "B738",
+    "registration": "VT-QWI",
+    "airline": "IX",
+    "seats": 189,
+    "initialStandId": "Stand_Est_06",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0044",
+    "type": "B788",
+    "registration": "VT-RZP",
+    "airline": "AI",
+    "seats": 242,
+    "initialStandId": "Stand_Est_04",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0045",
+    "type": "A320",
+    "registration": "VT-SCW",
+    "airline": "UK",
+    "seats": 180,
+    "initialStandId": "Stand_Est_04",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0046",
+    "type": "A320",
+    "registration": "VT-TFD",
+    "airline": "UK",
+    "seats": 180,
+    "initialStandId": "Stand_Est_04",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0047",
+    "type": "A321",
+    "registration": "VT-UIK",
+    "airline": "SQ",
+    "seats": 220,
+    "initialStandId": "Stand_Est_24",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0048",
+    "type": "A321",
+    "registration": "VT-VLR",
+    "airline": "QP",
+    "seats": 220,
+    "initialStandId": "Stand_Est_14",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0049",
+    "type": "A359",
+    "registration": "VT-WOY",
+    "airline": "MH",
+    "seats": 298,
+    "initialStandId": "Stand_T1_Bay_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0050",
+    "type": "A320",
+    "registration": "VT-XRF",
+    "airline": "AI",
+    "seats": 180,
+    "initialStandId": "Stand_Est_02",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0051",
+    "type": "A321",
+    "registration": "VT-YUM",
+    "airline": "UK",
+    "seats": 220,
+    "initialStandId": "Stand_T4_Bay_34",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0052",
+    "type": "AT72",
+    "registration": "VT-ZXT",
+    "airline": "SQ",
+    "seats": 70,
+    "initialStandId": "Stand_T2_Bay_27",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0053",
+    "type": "AT72",
+    "registration": "VT-AAA",
+    "airline": "AI",
+    "seats": 70,
+    "initialStandId": "Stand_Est_07",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0054",
+    "type": "B738",
+    "registration": "VT-BDH",
+    "airline": "6E",
+    "seats": 189,
+    "initialStandId": "Stand_T1_Bay_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0055",
+    "type": "A321",
+    "registration": "VT-CGO",
+    "airline": "SG",
+    "seats": 220,
+    "initialStandId": "Stand_Est_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0056",
+    "type": "B788",
+    "registration": "VT-DJV",
+    "airline": "IX",
+    "seats": 242,
+    "initialStandId": "Stand_T1_Bay_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0057",
+    "type": "A321",
+    "registration": "VT-EMC",
+    "airline": "QP",
+    "seats": 220,
+    "initialStandId": "Stand_T1_Bay_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0058",
+    "type": "AT72",
+    "registration": "VT-FPJ",
+    "airline": "AI",
+    "seats": 70,
+    "initialStandId": "Stand_Est_21",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0059",
+    "type": "AT72",
+    "registration": "VT-GSQ",
+    "airline": "MH",
+    "seats": 70,
+    "initialStandId": "Stand_T1_Bay_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0060",
+    "type": "B738",
+    "registration": "VT-HVX",
+    "airline": "SQ",
+    "seats": 189,
+    "initialStandId": "Stand_T2_Bay_27",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0061",
+    "type": "A320",
+    "registration": "VT-IYE",
+    "airline": "QR",
+    "seats": 180,
+    "initialStandId": "Stand_Est_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0062",
+    "type": "A359",
+    "registration": "VT-JBL",
+    "airline": "MH",
+    "seats": 298,
+    "initialStandId": "Stand_Est_24",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0063",
+    "type": "B738",
+    "registration": "VT-KES",
+    "airline": "SG",
+    "seats": 189,
+    "initialStandId": "Stand_Est_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0064",
+    "type": "B738",
+    "registration": "VT-LHZ",
+    "airline": "QR",
+    "seats": 189,
+    "initialStandId": "Stand_Est_24",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0065",
+    "type": "B788",
+    "registration": "VT-MKG",
+    "airline": "AI",
+    "seats": 242,
+    "initialStandId": "Stand_Est_11",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0066",
+    "type": "A321",
+    "registration": "VT-NNN",
+    "airline": "QR",
+    "seats": 220,
+    "initialStandId": "Stand_T1_Bay_23",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0067",
+    "type": "B788",
+    "registration": "VT-OQU",
+    "airline": "AI",
+    "seats": 242,
+    "initialStandId": "Stand_Est_15",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0068",
+    "type": "AT72",
+    "registration": "VT-PTB",
+    "airline": "6E",
+    "seats": 70,
+    "initialStandId": "Stand_Est_18",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0069",
+    "type": "A320",
+    "registration": "VT-QWI",
+    "airline": "AI",
+    "seats": 180,
+    "initialStandId": "Stand_T1_Bay_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0070",
+    "type": "B788",
+    "registration": "VT-RZP",
+    "airline": "6E",
+    "seats": 242,
+    "initialStandId": "Stand_Est_14",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0071",
+    "type": "AT72",
+    "registration": "VT-SCW",
+    "airline": "SG",
+    "seats": 70,
+    "initialStandId": "Stand_Est_23",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0072",
+    "type": "B738",
+    "registration": "VT-TFD",
+    "airline": "SG",
+    "seats": 189,
+    "initialStandId": "Stand_T2_Bay_27",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0073",
+    "type": "AT72",
+    "registration": "VT-UIK",
+    "airline": "SG",
+    "seats": 70,
+    "initialStandId": "Stand_Est_04",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0074",
+    "type": "A320",
+    "registration": "VT-VLR",
+    "airline": "UK",
+    "seats": 180,
+    "initialStandId": "Stand_Est_06",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0075",
+    "type": "A359",
+    "registration": "VT-WOY",
+    "airline": "IX",
+    "seats": 298,
+    "initialStandId": "Stand_Est_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0076",
+    "type": "B788",
+    "registration": "VT-XRF",
+    "airline": "AI",
+    "seats": 242,
+    "initialStandId": "Stand_T1_Bay_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0077",
+    "type": "A321",
+    "registration": "VT-YUM",
+    "airline": "6E",
+    "seats": 220,
+    "initialStandId": "Stand_Est_09",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0078",
+    "type": "B738",
+    "registration": "VT-ZXT",
+    "airline": "6E",
+    "seats": 189,
+    "initialStandId": "Stand_Est_14",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0079",
+    "type": "AT72",
+    "registration": "VT-AAA",
+    "airline": "AI",
+    "seats": 70,
+    "initialStandId": "Stand_Est_14",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0080",
+    "type": "A320",
+    "registration": "VT-BDH",
+    "airline": "6E",
+    "seats": 180,
+    "initialStandId": "Stand_Est_05",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0081",
+    "type": "AT72",
+    "registration": "VT-CGO",
+    "airline": "MH",
+    "seats": 70,
+    "initialStandId": "Stand_Est_21",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0082",
+    "type": "B788",
+    "registration": "VT-DJV",
+    "airline": "SG",
+    "seats": 242,
+    "initialStandId": "Stand_Est_15",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0083",
+    "type": "A359",
+    "registration": "VT-EMC",
+    "airline": "MH",
+    "seats": 298,
+    "initialStandId": "Stand_Est_12",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0084",
+    "type": "B738",
+    "registration": "VT-FPJ",
+    "airline": "AI",
+    "seats": 189,
+    "initialStandId": "Stand_T4_Bay_34",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0085",
+    "type": "B738",
+    "registration": "VT-GSQ",
+    "airline": "QR",
+    "seats": 189,
+    "initialStandId": "Stand_Est_05",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0086",
+    "type": "A321",
+    "registration": "VT-HVX",
+    "airline": "SQ",
+    "seats": 220,
+    "initialStandId": "Stand_Est_11",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0087",
+    "type": "A321",
+    "registration": "VT-IYE",
+    "airline": "EK",
+    "seats": 220,
+    "initialStandId": "Stand_Est_10",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0088",
+    "type": "B788",
+    "registration": "VT-JBL",
+    "airline": "SQ",
+    "seats": 242,
+    "initialStandId": "Stand_Est_13",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0089",
+    "type": "A321",
+    "registration": "VT-KES",
+    "airline": "QP",
+    "seats": 220,
+    "initialStandId": "Stand_Est_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0090",
+    "type": "AT72",
+    "registration": "VT-LHZ",
+    "airline": "QR",
+    "seats": 70,
+    "initialStandId": "Stand_Est_10",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0091",
+    "type": "A359",
+    "registration": "VT-MKG",
+    "airline": "UK",
+    "seats": 298,
+    "initialStandId": "Stand_Est_15",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0092",
+    "type": "B788",
+    "registration": "VT-NNN",
+    "airline": "QP",
+    "seats": 242,
+    "initialStandId": "Stand_Est_01",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0093",
+    "type": "A321",
+    "registration": "VT-OQU",
+    "airline": "QP",
+    "seats": 220,
+    "initialStandId": "Stand_T1_Bay_21",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0094",
+    "type": "A359",
+    "registration": "VT-PTB",
+    "airline": "UK",
+    "seats": 298,
+    "initialStandId": "Stand_Est_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0095",
+    "type": "A359",
+    "registration": "VT-QWI",
+    "airline": "AI",
+    "seats": 298,
+    "initialStandId": "Stand_Est_08",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0096",
+    "type": "B788",
+    "registration": "VT-RZP",
+    "airline": "QP",
+    "seats": 242,
+    "initialStandId": "Stand_Est_09",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0097",
+    "type": "B788",
+    "registration": "VT-SCW",
+    "airline": "SG",
+    "seats": 242,
+    "initialStandId": "Stand_Est_24",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0098",
+    "type": "B738",
+    "registration": "VT-TFD",
+    "airline": "QR",
+    "seats": 189,
+    "initialStandId": "Stand_Est_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0099",
+    "type": "AT72",
+    "registration": "VT-UIK",
+    "airline": "SG",
+    "seats": 70,
+    "initialStandId": "Stand_T4_Bay_35",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0100",
+    "type": "A359",
+    "registration": "VT-VLR",
+    "airline": "UK",
+    "seats": 298,
+    "initialStandId": "Stand_T1_Bay_21",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0101",
+    "type": "B738",
+    "registration": "VT-WOY",
+    "airline": "EK",
+    "seats": 189,
+    "initialStandId": "Stand_Est_05",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0102",
+    "type": "A359",
+    "registration": "VT-XRF",
+    "airline": "AI",
+    "seats": 298,
+    "initialStandId": "Stand_Est_14",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0103",
+    "type": "A321",
+    "registration": "VT-YUM",
+    "airline": "QR",
+    "seats": 220,
+    "initialStandId": "Stand_T4_Bay_35",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0104",
+    "type": "AT72",
+    "registration": "VT-ZXT",
+    "airline": "QP",
+    "seats": 70,
+    "initialStandId": "Stand_Est_10",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0105",
+    "type": "A359",
+    "registration": "VT-AAA",
+    "airline": "QR",
+    "seats": 298,
+    "initialStandId": "Stand_Est_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0106",
+    "type": "AT72",
+    "registration": "VT-BDH",
+    "airline": "SG",
+    "seats": 70,
+    "initialStandId": "Stand_Est_09",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0107",
+    "type": "AT72",
+    "registration": "VT-CGO",
+    "airline": "6E",
+    "seats": 70,
+    "initialStandId": "Stand_Est_18",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0108",
+    "type": "B788",
+    "registration": "VT-DJV",
+    "airline": "QR",
+    "seats": 242,
+    "initialStandId": "Stand_Est_21",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0109",
+    "type": "B738",
+    "registration": "VT-EMC",
+    "airline": "IX",
+    "seats": 189,
+    "initialStandId": "Stand_Est_10",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0110",
+    "type": "A320",
+    "registration": "VT-FPJ",
+    "airline": "SQ",
+    "seats": 180,
+    "initialStandId": "Stand_T2_Bay_27",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0111",
+    "type": "A320",
+    "registration": "VT-GSQ",
+    "airline": "MH",
+    "seats": 180,
+    "initialStandId": "Stand_Est_16",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0112",
+    "type": "AT72",
+    "registration": "VT-HVX",
+    "airline": "AI",
+    "seats": 70,
+    "initialStandId": "Stand_T1_Bay_23",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0113",
+    "type": "A321",
+    "registration": "VT-IYE",
+    "airline": "SG",
+    "seats": 220,
+    "initialStandId": "Stand_T2_Bay_26",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0114",
+    "type": "A321",
+    "registration": "VT-JBL",
+    "airline": "6E",
+    "seats": 220,
+    "initialStandId": "Stand_Est_18",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0115",
+    "type": "B788",
+    "registration": "VT-KES",
+    "airline": "QP",
+    "seats": 242,
+    "initialStandId": "Stand_Est_06",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0116",
+    "type": "B738",
+    "registration": "VT-LHZ",
+    "airline": "UK",
+    "seats": 189,
+    "initialStandId": "Stand_Est_09",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0117",
+    "type": "B788",
+    "registration": "VT-MKG",
+    "airline": "UK",
+    "seats": 242,
+    "initialStandId": "Stand_Est_10",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0118",
+    "type": "A320",
+    "registration": "VT-NNN",
+    "airline": "EK",
+    "seats": 180,
+    "initialStandId": "Stand_T2_Unnumbered",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0119",
+    "type": "A321",
+    "registration": "VT-OQU",
+    "airline": "EK",
+    "seats": 220,
+    "initialStandId": "Stand_Est_11",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0120",
+    "type": "A359",
+    "registration": "VT-PTB",
+    "airline": "UK",
+    "seats": 298,
+    "initialStandId": "Stand_Est_11",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0121",
+    "type": "AT72",
+    "registration": "VT-QWI",
+    "airline": "6E",
+    "seats": 70,
+    "initialStandId": "Stand_Est_07",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0122",
+    "type": "AT72",
+    "registration": "VT-RZP",
+    "airline": "QR",
+    "seats": 70,
+    "initialStandId": "Stand_T4_Bay_36",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0123",
+    "type": "B738",
+    "registration": "VT-SCW",
+    "airline": "UK",
+    "seats": 189,
+    "initialStandId": "Stand_Est_09",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0124",
+    "type": "B738",
+    "registration": "VT-TFD",
+    "airline": "EK",
+    "seats": 189,
+    "initialStandId": "Stand_T4_Bay_36",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0125",
+    "type": "A321",
+    "registration": "VT-UIK",
+    "airline": "QR",
+    "seats": 220,
+    "initialStandId": "Stand_Est_13",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0126",
+    "type": "A359",
+    "registration": "VT-VLR",
+    "airline": "QR",
+    "seats": 298,
+    "initialStandId": "Stand_Est_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0127",
+    "type": "A359",
+    "registration": "VT-WOY",
+    "airline": "EK",
+    "seats": 298,
+    "initialStandId": "Stand_T4_Bay_35",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0128",
+    "type": "A320",
+    "registration": "VT-XRF",
+    "airline": "QP",
+    "seats": 180,
+    "initialStandId": "Stand_T2_Bay_27",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0129",
+    "type": "B738",
+    "registration": "VT-YUM",
+    "airline": "6E",
+    "seats": 189,
+    "initialStandId": "Stand_Est_09",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0130",
+    "type": "A320",
+    "registration": "VT-ZXT",
+    "airline": "6E",
+    "seats": 180,
+    "initialStandId": "Stand_T1_Bay_23",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0131",
+    "type": "A321",
+    "registration": "VT-AAA",
+    "airline": "MH",
+    "seats": 220,
+    "initialStandId": "Stand_T4_Bay_35",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0132",
+    "type": "B738",
+    "registration": "VT-BDH",
+    "airline": "SQ",
+    "seats": 189,
+    "initialStandId": "Stand_T1_Bay_23",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0133",
+    "type": "AT72",
+    "registration": "VT-CGO",
+    "airline": "QR",
+    "seats": 70,
+    "initialStandId": "Stand_Est_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0134",
+    "type": "B738",
+    "registration": "VT-DJV",
+    "airline": "IX",
+    "seats": 189,
+    "initialStandId": "Stand_T1_Bay_21",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0135",
+    "type": "A320",
+    "registration": "VT-EMC",
+    "airline": "MH",
+    "seats": 180,
+    "initialStandId": "Stand_T1_Bay_25",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0136",
+    "type": "B788",
+    "registration": "VT-FPJ",
+    "airline": "AI",
+    "seats": 242,
+    "initialStandId": "Stand_T4_Bay_36",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0137",
+    "type": "AT72",
+    "registration": "VT-GSQ",
+    "airline": "UK",
+    "seats": 70,
+    "initialStandId": "Stand_Est_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0138",
+    "type": "A321",
+    "registration": "VT-HVX",
+    "airline": "SG",
+    "seats": 220,
+    "initialStandId": "Stand_Est_14",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0139",
+    "type": "A359",
+    "registration": "VT-IYE",
+    "airline": "SQ",
+    "seats": 298,
+    "initialStandId": "Stand_Est_15",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0140",
+    "type": "AT72",
+    "registration": "VT-JBL",
+    "airline": "AI",
+    "seats": 70,
+    "initialStandId": "Stand_Est_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0141",
+    "type": "A321",
+    "registration": "VT-KES",
+    "airline": "EK",
+    "seats": 220,
+    "initialStandId": "Stand_Est_17",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0142",
+    "type": "B788",
+    "registration": "VT-LHZ",
+    "airline": "QP",
+    "seats": 242,
+    "initialStandId": "Stand_Est_04",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0143",
+    "type": "A321",
+    "registration": "VT-MKG",
+    "airline": "IX",
+    "seats": 220,
+    "initialStandId": "Stand_T1_Bay_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0144",
+    "type": "B788",
+    "registration": "VT-NNN",
+    "airline": "IX",
+    "seats": 242,
+    "initialStandId": "Stand_Est_07",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0145",
+    "type": "AT72",
+    "registration": "VT-OQU",
+    "airline": "QP",
+    "seats": 70,
+    "initialStandId": "Stand_Est_15",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0146",
+    "type": "A320",
+    "registration": "VT-PTB",
+    "airline": "QR",
+    "seats": 180,
+    "initialStandId": "Stand_Est_04",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0147",
+    "type": "A321",
+    "registration": "VT-QWI",
+    "airline": "IX",
+    "seats": 220,
+    "initialStandId": "Stand_T2_Bay_27",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0148",
+    "type": "A359",
+    "registration": "VT-RZP",
+    "airline": "EK",
+    "seats": 298,
+    "initialStandId": "Stand_T4_Bay_36",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0149",
+    "type": "AT72",
+    "registration": "VT-SCW",
+    "airline": "IX",
+    "seats": 70,
+    "initialStandId": "Stand_Est_15",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0150",
+    "type": "A321",
+    "registration": "VT-TFD",
+    "airline": "IX",
+    "seats": 220,
+    "initialStandId": "Stand_T1_Bay_25",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0151",
+    "type": "A321",
+    "registration": "VT-UIK",
+    "airline": "QR",
+    "seats": 220,
+    "initialStandId": "Stand_Est_06",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0152",
+    "type": "AT72",
+    "registration": "VT-VLR",
+    "airline": "IX",
+    "seats": 70,
+    "initialStandId": "Stand_Est_03",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0153",
+    "type": "A359",
+    "registration": "VT-WOY",
+    "airline": "6E",
+    "seats": 298,
+    "initialStandId": "Stand_Est_11",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0154",
+    "type": "B738",
+    "registration": "VT-XRF",
+    "airline": "SQ",
+    "seats": 189,
+    "initialStandId": "Stand_Est_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0155",
+    "type": "AT72",
+    "registration": "VT-YUM",
+    "airline": "UK",
+    "seats": 70,
+    "initialStandId": "Stand_T1_Bay_25",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0156",
+    "type": "A320",
+    "registration": "VT-ZXT",
+    "airline": "MH",
+    "seats": 180,
+    "initialStandId": "Stand_T1_Bay_25",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0157",
+    "type": "A321",
+    "registration": "VT-AAA",
+    "airline": "QR",
+    "seats": 220,
+    "initialStandId": "Stand_Est_15",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0158",
+    "type": "A359",
+    "registration": "VT-BDH",
+    "airline": "IX",
+    "seats": 298,
+    "initialStandId": "Stand_Est_07",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0159",
+    "type": "B738",
+    "registration": "VT-CGO",
+    "airline": "UK",
+    "seats": 189,
+    "initialStandId": "Stand_Est_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0160",
+    "type": "A320",
+    "registration": "VT-DJV",
+    "airline": "6E",
+    "seats": 180,
+    "initialStandId": "Stand_Est_24",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0161",
+    "type": "A321",
+    "registration": "VT-EMC",
+    "airline": "MH",
+    "seats": 220,
+    "initialStandId": "Stand_Est_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0162",
+    "type": "AT72",
+    "registration": "VT-FPJ",
+    "airline": "UK",
+    "seats": 70,
+    "initialStandId": "Stand_Est_17",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0163",
+    "type": "B788",
+    "registration": "VT-GSQ",
+    "airline": "QP",
+    "seats": 242,
+    "initialStandId": "Stand_Est_23",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0164",
+    "type": "A321",
+    "registration": "VT-HVX",
+    "airline": "SG",
+    "seats": 220,
+    "initialStandId": "Stand_T1_Bay_25",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0165",
+    "type": "A321",
+    "registration": "VT-IYE",
+    "airline": "UK",
+    "seats": 220,
+    "initialStandId": "Stand_Est_01",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0166",
+    "type": "A359",
+    "registration": "VT-JBL",
+    "airline": "SQ",
+    "seats": 298,
+    "initialStandId": "Stand_Est_03",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0167",
+    "type": "AT72",
+    "registration": "VT-KES",
+    "airline": "UK",
+    "seats": 70,
+    "initialStandId": "Stand_T4_Bay_36",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0168",
+    "type": "A320",
+    "registration": "VT-LHZ",
+    "airline": "QR",
+    "seats": 180,
+    "initialStandId": "Stand_T1_Bay_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0169",
+    "type": "B738",
+    "registration": "VT-MKG",
+    "airline": "SG",
+    "seats": 189,
+    "initialStandId": "Stand_Est_03",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0170",
+    "type": "A320",
+    "registration": "VT-NNN",
+    "airline": "QP",
+    "seats": 180,
+    "initialStandId": "Stand_Est_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0171",
+    "type": "AT72",
+    "registration": "VT-OQU",
+    "airline": "QR",
+    "seats": 70,
+    "initialStandId": "Stand_Est_01",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0172",
+    "type": "B788",
+    "registration": "VT-PTB",
+    "airline": "MH",
+    "seats": 242,
+    "initialStandId": "Stand_T2_Unnumbered",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0173",
+    "type": "A320",
+    "registration": "VT-QWI",
+    "airline": "6E",
+    "seats": 180,
+    "initialStandId": "Stand_Est_17",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0174",
+    "type": "B738",
+    "registration": "VT-RZP",
+    "airline": "SG",
+    "seats": 189,
+    "initialStandId": "Stand_T2_Bay_27",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0175",
+    "type": "A320",
+    "registration": "VT-SCW",
+    "airline": "AI",
+    "seats": 180,
+    "initialStandId": "Stand_Est_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0176",
+    "type": "B738",
+    "registration": "VT-TFD",
+    "airline": "QP",
+    "seats": 189,
+    "initialStandId": "Stand_T2_Bay_26",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0177",
+    "type": "AT72",
+    "registration": "VT-UIK",
+    "airline": "IX",
+    "seats": 70,
+    "initialStandId": "Stand_Est_14",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0178",
+    "type": "B738",
+    "registration": "VT-VLR",
+    "airline": "SG",
+    "seats": 189,
+    "initialStandId": "Stand_Est_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0179",
+    "type": "B788",
+    "registration": "VT-WOY",
+    "airline": "AI",
+    "seats": 242,
+    "initialStandId": "Stand_Est_15",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0180",
+    "type": "AT72",
+    "registration": "VT-XRF",
+    "airline": "UK",
+    "seats": 70,
+    "initialStandId": "Stand_T1_Bay_24",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0181",
+    "type": "A359",
+    "registration": "VT-YUM",
+    "airline": "EK",
+    "seats": 298,
+    "initialStandId": "Stand_T2_Unnumbered",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0182",
+    "type": "A320",
+    "registration": "VT-ZXT",
+    "airline": "SQ",
+    "seats": 180,
+    "initialStandId": "Stand_T2_Unnumbered",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0183",
+    "type": "A359",
+    "registration": "VT-AAA",
+    "airline": "SG",
+    "seats": 298,
+    "initialStandId": "Stand_Est_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0184",
+    "type": "A359",
+    "registration": "VT-BDH",
+    "airline": "SQ",
+    "seats": 298,
+    "initialStandId": "Stand_Est_24",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0185",
+    "type": "A321",
+    "registration": "VT-CGO",
+    "airline": "6E",
+    "seats": 220,
+    "initialStandId": "Stand_T1_Bay_25",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0186",
+    "type": "A321",
+    "registration": "VT-DJV",
+    "airline": "EK",
+    "seats": 220,
+    "initialStandId": "Stand_Est_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0187",
+    "type": "A359",
+    "registration": "VT-EMC",
+    "airline": "IX",
+    "seats": 298,
+    "initialStandId": "Stand_Est_18",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0188",
+    "type": "AT72",
+    "registration": "VT-FPJ",
+    "airline": "UK",
+    "seats": 70,
+    "initialStandId": "Stand_Est_02",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0189",
+    "type": "A320",
+    "registration": "VT-GSQ",
+    "airline": "QR",
+    "seats": 180,
+    "initialStandId": "Stand_T1_Bay_21",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0190",
+    "type": "A320",
+    "registration": "VT-HVX",
+    "airline": "UK",
+    "seats": 180,
+    "initialStandId": "Stand_T2_Bay_26",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0191",
+    "type": "B738",
+    "registration": "VT-IYE",
+    "airline": "IX",
+    "seats": 189,
+    "initialStandId": "Stand_Est_09",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0192",
+    "type": "A359",
+    "registration": "VT-JBL",
+    "airline": "IX",
+    "seats": 298,
+    "initialStandId": "Stand_Est_07",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0193",
+    "type": "A359",
+    "registration": "VT-KES",
+    "airline": "SG",
+    "seats": 298,
+    "initialStandId": "Stand_Est_23",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0194",
+    "type": "B788",
+    "registration": "VT-LHZ",
+    "airline": "AI",
+    "seats": 242,
+    "initialStandId": "Stand_T1_Bay_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0195",
+    "type": "AT72",
+    "registration": "VT-MKG",
+    "airline": "MH",
+    "seats": 70,
+    "initialStandId": "Stand_T1_Bay_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0196",
+    "type": "A359",
+    "registration": "VT-NNN",
+    "airline": "EK",
+    "seats": 298,
+    "initialStandId": "Stand_T1_Bay_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0197",
+    "type": "B788",
+    "registration": "VT-OQU",
+    "airline": "UK",
+    "seats": 242,
+    "initialStandId": "Stand_Est_11",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0198",
+    "type": "AT72",
+    "registration": "VT-PTB",
+    "airline": "IX",
+    "seats": 70,
+    "initialStandId": "Stand_Est_12",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0199",
+    "type": "A320",
+    "registration": "VT-QWI",
+    "airline": "AI",
+    "seats": 180,
+    "initialStandId": "Stand_T1_Bay_23",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0200",
+    "type": "A320",
+    "registration": "VT-RZP",
+    "airline": "QR",
+    "seats": 180,
+    "initialStandId": "Stand_Est_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0201",
+    "type": "B738",
+    "registration": "VT-SCW",
+    "airline": "6E",
+    "seats": 189,
+    "initialStandId": "Stand_T4_Bay_35",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0202",
+    "type": "AT72",
+    "registration": "VT-TFD",
+    "airline": "AI",
+    "seats": 70,
+    "initialStandId": "Stand_Est_16",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0203",
+    "type": "A359",
+    "registration": "VT-UIK",
+    "airline": "UK",
+    "seats": 298,
+    "initialStandId": "Stand_Est_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0204",
+    "type": "A321",
+    "registration": "VT-VLR",
+    "airline": "IX",
+    "seats": 220,
+    "initialStandId": "Stand_T1_Bay_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0205",
+    "type": "A359",
+    "registration": "VT-WOY",
+    "airline": "SG",
+    "seats": 298,
+    "initialStandId": "Stand_Est_02",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0206",
+    "type": "A321",
+    "registration": "VT-XRF",
+    "airline": "EK",
+    "seats": 220,
+    "initialStandId": "Stand_T1_Bay_19",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0207",
+    "type": "AT72",
+    "registration": "VT-YUM",
+    "airline": "QR",
+    "seats": 70,
+    "initialStandId": "Stand_Est_16",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0208",
+    "type": "A359",
+    "registration": "VT-ZXT",
+    "airline": "IX",
+    "seats": 298,
+    "initialStandId": "Stand_T4_Bay_36",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0209",
+    "type": "A359",
+    "registration": "VT-AAA",
+    "airline": "6E",
+    "seats": 298,
+    "initialStandId": "Stand_T4_Bay_35",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0210",
+    "type": "A359",
+    "registration": "VT-BDH",
+    "airline": "QP",
+    "seats": 298,
+    "initialStandId": "Stand_Est_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0211",
+    "type": "A321",
+    "registration": "VT-CGO",
+    "airline": "QR",
+    "seats": 220,
+    "initialStandId": "Stand_Est_20",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0212",
+    "type": "AT72",
+    "registration": "VT-DJV",
+    "airline": "SQ",
+    "seats": 70,
+    "initialStandId": "Stand_Est_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0213",
+    "type": "B738",
+    "registration": "VT-EMC",
+    "airline": "EK",
+    "seats": 189,
+    "initialStandId": "Stand_T1_Bay_22",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0214",
+    "type": "B788",
+    "registration": "VT-FPJ",
+    "airline": "SG",
+    "seats": 242,
+    "initialStandId": "Stand_Est_04",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0215",
+    "type": "A359",
+    "registration": "VT-GSQ",
+    "airline": "6E",
+    "seats": 298,
+    "initialStandId": "Stand_T2_Bay_27",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0216",
+    "type": "B788",
+    "registration": "VT-HVX",
+    "airline": "6E",
+    "seats": 242,
+    "initialStandId": "Stand_T4_Bay_34",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0217",
+    "type": "A359",
+    "registration": "VT-IYE",
+    "airline": "IX",
+    "seats": 298,
+    "initialStandId": "Stand_Est_01",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0218",
+    "type": "B738",
+    "registration": "VT-JBL",
+    "airline": "QP",
+    "seats": 189,
+    "initialStandId": "Stand_Est_10",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0219",
+    "type": "AT72",
+    "registration": "VT-KES",
+    "airline": "EK",
+    "seats": 70,
+    "initialStandId": "Stand_T1_Bay_25",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0220",
+    "type": "AT72",
+    "registration": "VT-LHZ",
+    "airline": "MH",
+    "seats": 70,
+    "initialStandId": "Stand_Est_11",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0221",
+    "type": "A359",
+    "registration": "VT-MKG",
+    "airline": "QP",
+    "seats": 298,
+    "initialStandId": "Stand_T1_Bay_24",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0222",
+    "type": "A320",
+    "registration": "VT-NNN",
+    "airline": "6E",
+    "seats": 180,
+    "initialStandId": "Stand_Est_04",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0223",
+    "type": "A320",
+    "registration": "VT-OQU",
+    "airline": "SG",
+    "seats": 180,
+    "initialStandId": "Stand_T4_Bay_35",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0224",
+    "type": "A321",
+    "registration": "VT-PTB",
+    "airline": "UK",
+    "seats": 220,
+    "initialStandId": "Stand_Est_01",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0225",
+    "type": "A321",
+    "registration": "VT-QWI",
+    "airline": "IX",
+    "seats": 220,
+    "initialStandId": "Stand_Est_13",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0226",
+    "type": "B788",
+    "registration": "VT-RZP",
+    "airline": "AI",
+    "seats": 242,
+    "initialStandId": "Stand_T1_Bay_23",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0227",
+    "type": "AT72",
+    "registration": "VT-SCW",
+    "airline": "SQ",
+    "seats": 70,
+    "initialStandId": "Stand_T4_Bay_34",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0228",
+    "type": "A359",
+    "registration": "VT-TFD",
+    "airline": "SG",
+    "seats": 298,
+    "initialStandId": "Stand_Est_11",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0229",
+    "type": "A320",
+    "registration": "VT-UIK",
+    "airline": "QR",
+    "seats": 180,
+    "initialStandId": "Stand_Est_01",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0230",
+    "type": "A359",
+    "registration": "VT-VLR",
+    "airline": "MH",
+    "seats": 298,
+    "initialStandId": "Stand_Est_09",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0231",
+    "type": "A321",
+    "registration": "VT-WOY",
+    "airline": "UK",
+    "seats": 220,
+    "initialStandId": "Stand_Est_01",
+    "initialPosition": null
+  },
+  {
+    "id": "AC_0232",
+    "type": "AT72",
+    "registration": "VT-XRF",
+    "airline": "QP",
+    "seats": 70,
+    "initialStandId": "Stand_Est_08",
+    "initialPosition": null
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "BELT_T1_01",
+    "label": "T1 Belt 1",
+    "terminal": "T1",
+    "poiRef": "T1_L0_Arrival_POI_Baggage_01",
+    "currentFlightId": null
+  },
+  {
+    "id": "BELT_T1_02",
+    "label": "T1 Belt 2",
+    "terminal": "T1",
+    "poiRef": "T1_L0_Arrival_POI_Baggage_02",
+    "currentFlightId": null
+  },
+  {
+    "id": "BELT_T2_01",
+    "label": "T2 Belt 1",
+    "terminal": "T2",
+    "poiRef": "T2_L0_Arrival_POI_Baggage_01",
+    "currentFlightId": null
+  },
+  {
+    "id": "BELT_T2_02",
+    "label": "T2 Belt 2",
+    "terminal": "T2",
+    "poiRef": "T2_L0_Arrival_POI_Baggage_02",
+    "currentFlightId": null
+  },
+  {
+    "id": "BELT_T2_03",
+    "label": "T2 Belt 3",
+    "terminal": "T2",
+    "poiRef": "T2_L0_Arrival_POI_Baggage_03",
+    "currentFlightId": null
+  },
+  {
+    "id": "BELT_T4_01",
+    "label": "T4 Belt 1",
+    "terminal": "T4",
+    "poiRef": "T4_L0_Arrival_POI_Baggage_01",
+    "currentFlightId": null
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "time": "2026-12-09T00:00:00+05:30",
+    "windDirDeg": 100,
+    "windKt": 12,
+    "visibilityM": 9685,
+    "tempC": 34,
+    "precipMm": 0,
+    "conditions": "Clear",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T01:00:00+05:30",
+    "windDirDeg": 92,
+    "windKt": 18,
+    "visibilityM": 6976,
+    "tempC": 29,
+    "precipMm": 0.1,
+    "conditions": "Clear",
+    "activeRunwayHint": "07"
+  },
+  {
+    "time": "2026-12-09T02:00:00+05:30",
+    "windDirDeg": 100,
+    "windKt": 13,
+    "visibilityM": 6065,
+    "tempC": 28,
+    "precipMm": 0.2,
+    "conditions": "Clear",
+    "activeRunwayHint": "07"
+  },
+  {
+    "time": "2026-12-09T03:00:00+05:30",
+    "windDirDeg": 47,
+    "windKt": 8,
+    "visibilityM": 9508,
+    "tempC": 30,
+    "precipMm": 0.2,
+    "conditions": "Clear",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T04:00:00+05:30",
+    "windDirDeg": 98,
+    "windKt": 18,
+    "visibilityM": 6491,
+    "tempC": 32,
+    "precipMm": 0,
+    "conditions": "Clear",
+    "activeRunwayHint": "07"
+  },
+  {
+    "time": "2026-12-09T05:00:00+05:30",
+    "windDirDeg": 65,
+    "windKt": 7,
+    "visibilityM": 8034,
+    "tempC": 31,
+    "precipMm": 0.2,
+    "conditions": "Clear",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T06:00:00+05:30",
+    "windDirDeg": 96,
+    "windKt": 8,
+    "visibilityM": 6398,
+    "tempC": 26,
+    "precipMm": 0.1,
+    "conditions": "Clear",
+    "activeRunwayHint": "07"
+  },
+  {
+    "time": "2026-12-09T07:00:00+05:30",
+    "windDirDeg": 71,
+    "windKt": 8,
+    "visibilityM": 8359,
+    "tempC": 30,
+    "precipMm": 0.1,
+    "conditions": "Clear",
+    "activeRunwayHint": "07"
+  },
+  {
+    "time": "2026-12-09T08:00:00+05:30",
+    "windDirDeg": 77,
+    "windKt": 15,
+    "visibilityM": 9023,
+    "tempC": 33,
+    "precipMm": 0.1,
+    "conditions": "Clear",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T09:00:00+05:30",
+    "windDirDeg": 87,
+    "windKt": 11,
+    "visibilityM": 9448,
+    "tempC": 31,
+    "precipMm": 0,
+    "conditions": "Clear",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T10:00:00+05:30",
+    "windDirDeg": 84,
+    "windKt": 6,
+    "visibilityM": 8878,
+    "tempC": 33,
+    "precipMm": 0.2,
+    "conditions": "Clear",
+    "activeRunwayHint": "07"
+  },
+  {
+    "time": "2026-12-09T11:00:00+05:30",
+    "windDirDeg": 77,
+    "windKt": 9,
+    "visibilityM": 9557,
+    "tempC": 30,
+    "precipMm": 0.2,
+    "conditions": "Clear",
+    "activeRunwayHint": "07"
+  },
+  {
+    "time": "2026-12-09T12:00:00+05:30",
+    "windDirDeg": 49,
+    "windKt": 10,
+    "visibilityM": 9100,
+    "tempC": 29,
+    "precipMm": 0.2,
+    "conditions": "Clear",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T13:00:00+05:30",
+    "windDirDeg": 77,
+    "windKt": 6,
+    "visibilityM": 6062,
+    "tempC": 31,
+    "precipMm": 0.2,
+    "conditions": "Clear",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T14:00:00+05:30",
+    "windDirDeg": 96,
+    "windKt": 4,
+    "visibilityM": 9328,
+    "tempC": 31,
+    "precipMm": 0,
+    "conditions": "Clear",
+    "activeRunwayHint": "07"
+  },
+  {
+    "time": "2026-12-09T15:00:00+05:30",
+    "windDirDeg": 90,
+    "windKt": 16,
+    "visibilityM": 4394,
+    "tempC": 28,
+    "precipMm": 2,
+    "conditions": "Rain",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T16:00:00+05:30",
+    "windDirDeg": 90,
+    "windKt": 16,
+    "visibilityM": 9277,
+    "tempC": 31,
+    "precipMm": 2,
+    "conditions": "Clouds",
+    "activeRunwayHint": "07"
+  },
+  {
+    "time": "2026-12-09T17:00:00+05:30",
+    "windDirDeg": 75,
+    "windKt": 15,
+    "visibilityM": 6132,
+    "tempC": 31,
+    "precipMm": 1,
+    "conditions": "Clouds",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T18:00:00+05:30",
+    "windDirDeg": 58,
+    "windKt": 13,
+    "visibilityM": 2419,
+    "tempC": 34,
+    "precipMm": 2.3,
+    "conditions": "Rain",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T19:00:00+05:30",
+    "windDirDeg": 53,
+    "windKt": 16,
+    "visibilityM": 7196,
+    "tempC": 32,
+    "precipMm": 0.1,
+    "conditions": "Clear",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T20:00:00+05:30",
+    "windDirDeg": 96,
+    "windKt": 17,
+    "visibilityM": 7700,
+    "tempC": 33,
+    "precipMm": 0,
+    "conditions": "Clear",
+    "activeRunwayHint": "12"
+  },
+  {
+    "time": "2026-12-09T21:00:00+05:30",
+    "windDirDeg": 69,
+    "windKt": 7,
+    "visibilityM": 8289,
+    "tempC": 33,
+    "precipMm": 0.1,
+    "conditions": "Clear",
+    "activeRunwayHint": "07"
+  },
+  {
+    "time": "2026-12-09T22:00:00+05:30",
+    "windDirDeg": 73,
+    "windKt": 18,
+    "visibilityM": 7037,
+    "tempC": 29,
+    "precipMm": 0.1,
+    "conditions": "Clear",
+    "activeRunwayHint": "07"
+  },
+  {
+    "time": "2026-12-09T23:00:00+05:30",
+    "windDirDeg": 66,
+    "windKt": 5,
+    "visibilityM": 8386,
+    "tempC": 26,
+    "precipMm": 0.2,
+    "conditions": "Clear",
+    "activeRunwayHint": "07"
+  }
+]

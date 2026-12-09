@@ -1,0 +1,82 @@
+[
+  {
+    "id": "GATE_T1_19",
+    "label": "T1 Gate 19",
+    "terminal": "T1",
+    "standId": "Stand_T1_Bay_19",
+    "poiRef": null,
+    "kind": "boarding"
+  },
+  {
+    "id": "GATE_T1_20",
+    "label": "T1 Gate 20",
+    "terminal": "T1",
+    "standId": "Stand_T1_Bay_20",
+    "poiRef": null,
+    "kind": "boarding"
+  },
+  {
+    "id": "GATE_T1_21",
+    "label": "T1 Gate 21",
+    "terminal": "T1",
+    "standId": "Stand_T1_Bay_21",
+    "poiRef": null,
+    "kind": "boarding"
+  },
+  {
+    "id": "GATE_T1_22",
+    "label": "T1 Gate 22",
+    "terminal": "T1",
+    "standId": "Stand_T1_Bay_22",
+    "poiRef": null,
+    "kind": "boarding"
+  },
+  {
+    "id": "GATE_T1_23",
+    "label": "T1 Gate 23",
+    "terminal": "T1",
+    "standId": "Stand_T1_Bay_23",
+    "poiRef": null,
+    "kind": "boarding"
+  },
+  {
+    "id": "GATE_T1_24",
+    "label": "T1 Gate 24",
+    "terminal": "T1",
+    "standId": "Stand_T1_Bay_24",
+    "poiRef": null,
+    "kind": "boarding"
+  },
+  {
+    "id": "GATE_T1_25",
+    "label": "T1 Gate 25",
+    "terminal": "T1",
+    "standId": "Stand_T1_Bay_25",
+    "poiRef": null,
+    "kind": "boarding"
+  },
+  {
+    "id": "GATE_T2_26",
+    "label": "T2 Gate 26",
+    "terminal": "T2",
+    "standId": "Stand_T2_Bay_26",
+    "poiRef": null,
+    "kind": "boarding"
+  },
+  {
+    "id": "GATE_T4_35",
+    "label": "T4 Gate 35",
+    "terminal": "T4",
+    "standId": "Stand_T4_Bay_35",
+    "poiRef": null,
+    "kind": "boarding"
+  },
+  {
+    "id": "GATE_T4_36",
+    "label": "T4 Gate 36",
+    "terminal": "T4",
+    "standId": "Stand_T4_Bay_36",
+    "poiRef": null,
+    "kind": "boarding"
+  }
+]

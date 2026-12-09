@@ -1,0 +1,170 @@
+[
+  {
+    "id": "Aerobridge_T1_Bay_19",
+    "modelName": "Aerobridge_T1_Bay_19",
+    "kind": "jet_bridge",
+    "label": "Jet bridge T1 Bay 19",
+    "terminal": "T1",
+    "status": "Up"
+  },
+  {
+    "id": "Aerobridge_T1_Bay_20",
+    "modelName": "Aerobridge_T1_Bay_20",
+    "kind": "jet_bridge",
+    "label": "Jet bridge T1 Bay 20",
+    "terminal": "T1",
+    "status": "Up"
+  },
+  {
+    "id": "Aerobridge_T1_Bay_21",
+    "modelName": "Aerobridge_T1_Bay_21",
+    "kind": "jet_bridge",
+    "label": "Jet bridge T1 Bay 21",
+    "terminal": "T1",
+    "status": "Up"
+  },
+  {
+    "id": "Aerobridge_T1_Bay_22",
+    "modelName": "Aerobridge_T1_Bay_22",
+    "kind": "jet_bridge",
+    "label": "Jet bridge T1 Bay 22",
+    "terminal": "T1",
+    "status": "Maintenance"
+  },
+  {
+    "id": "Aerobridge_T1_Bay_23",
+    "modelName": "Aerobridge_T1_Bay_23",
+    "kind": "jet_bridge",
+    "label": "Jet bridge T1 Bay 23",
+    "terminal": "T1",
+    "status": "Up"
+  },
+  {
+    "id": "Aerobridge_T1_Bay_24",
+    "modelName": "Aerobridge_T1_Bay_24",
+    "kind": "jet_bridge",
+    "label": "Jet bridge T1 Bay 24",
+    "terminal": "T1",
+    "status": "Up"
+  },
+  {
+    "id": "Aerobridge_T1_Bay_25",
+    "modelName": "Aerobridge_T1_Bay_25",
+    "kind": "jet_bridge",
+    "label": "Jet bridge T1 Bay 25",
+    "terminal": "T1",
+    "status": "Up"
+  },
+  {
+    "id": "Aerobridge_T2_Bay_26",
+    "modelName": "Aerobridge_T2_Bay_26",
+    "kind": "jet_bridge",
+    "label": "Jet bridge T2 Bay 26",
+    "terminal": "T2",
+    "status": "Up"
+  },
+  {
+    "id": "Aerobridge_T4_Bay_35",
+    "modelName": "Aerobridge_T4_Bay_35",
+    "kind": "jet_bridge",
+    "label": "Jet bridge T4 Bay 35",
+    "terminal": "T4",
+    "status": "Up"
+  },
+  {
+    "id": "Aerobridge_T4_Bay_36",
+    "modelName": "Aerobridge_T4_Bay_36",
+    "kind": "jet_bridge",
+    "label": "Jet bridge T4 Bay 36",
+    "terminal": "T4",
+    "status": "Up"
+  },
+  {
+    "id": "Aerobridge_T2_Unnumbered",
+    "modelName": "Aerobridge_T2_Unnumbered",
+    "kind": "jet_bridge",
+    "label": "Jet bridge T2 Bay ?",
+    "terminal": "T2",
+    "status": "Up"
+  },
+  {
+    "id": "ESC_T2_01",
+    "modelName": "T2-ESC-ESC24",
+    "kind": "escalator",
+    "label": "T2 Escalator ESC24",
+    "terminal": "T2",
+    "status": "Up"
+  },
+  {
+    "id": "LFT_T2_01",
+    "modelName": "T2-LFT-L13",
+    "kind": "lift",
+    "label": "T2 Lift L13",
+    "terminal": "T2",
+    "status": "Up"
+  },
+  {
+    "id": "XRAY_T2_01",
+    "modelName": null,
+    "kind": "xray",
+    "label": "T2 Security X-ray 1",
+    "terminal": "T2",
+    "status": "Up"
+  },
+  {
+    "id": "XRAY_T2_02",
+    "modelName": null,
+    "kind": "xray",
+    "label": "T2 Security X-ray 2",
+    "terminal": "T2",
+    "status": "Down"
+  },
+  {
+    "id": "EQ_BELT_T1_01",
+    "modelName": null,
+    "kind": "belt",
+    "label": "T1 Belt 1",
+    "terminal": "T1",
+    "status": "Up"
+  },
+  {
+    "id": "EQ_BELT_T1_02",
+    "modelName": null,
+    "kind": "belt",
+    "label": "T1 Belt 2",
+    "terminal": "T1",
+    "status": "Up"
+  },
+  {
+    "id": "EQ_BELT_T2_01",
+    "modelName": null,
+    "kind": "belt",
+    "label": "T2 Belt 1",
+    "terminal": "T2",
+    "status": "Up"
+  },
+  {
+    "id": "EQ_BELT_T2_02",
+    "modelName": null,
+    "kind": "belt",
+    "label": "T2 Belt 2",
+    "terminal": "T2",
+    "status": "Up"
+  },
+  {
+    "id": "EQ_BELT_T2_03",
+    "modelName": null,
+    "kind": "belt",
+    "label": "T2 Belt 3",
+    "terminal": "T2",
+    "status": "Up"
+  },
+  {
+    "id": "EQ_BELT_T4_01",
+    "modelName": null,
+    "kind": "belt",
+    "label": "T4 Belt 1",
+    "terminal": "T4",
+    "status": "Up"
+  }
+]

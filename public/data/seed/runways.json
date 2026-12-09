@@ -1,0 +1,18 @@
+[
+  {
+    "id": "RWY_07_25",
+    "modelName": "Runway_07_25",
+    "designator": "07/25",
+    "lengthM": 3661,
+    "widthM": 45,
+    "headingTrue": 72.5
+  },
+  {
+    "id": "RWY_12_30",
+    "modelName": "Runway_12_30",
+    "designator": "12/30",
+    "lengthM": 2890,
+    "widthM": 45,
+    "headingTrue": 122.5
+  }
+]

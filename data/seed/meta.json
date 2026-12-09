@@ -1,0 +1,9 @@
+{
+  "airportIata": "MAA",
+  "airportName": "Chennai International Airport",
+  "timezone": "Asia/Kolkata",
+  "simDay": "2026-12-09",
+  "randomSeed": 20261209,
+  "generatedAt": "2026-12-09T15:32:57.271Z",
+  "notes": "Synthetic seed for ops digital twin. No real passenger data."
+}

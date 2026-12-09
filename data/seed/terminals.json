@@ -1,0 +1,37 @@
+[
+  {
+    "id": "T1",
+    "modelName": "Terminal_1",
+    "name": "Terminal 1",
+    "floors": [
+      "T1_L0_Arrival",
+      "T1_L1_Mezzanine",
+      "T1_L2_Departure",
+      "T1_L3_VIP"
+    ]
+  },
+  {
+    "id": "T2",
+    "modelName": "Terminal_2",
+    "name": "Terminal 2",
+    "floors": [
+      "T2_B2_Basement",
+      "T2_B1_Basement_Loft",
+      "T2_L0_Arrival",
+      "T2_L1_Mezzanine",
+      "T2_L2_Departure",
+      "T2_L3_CIP"
+    ]
+  },
+  {
+    "id": "T4",
+    "modelName": "Terminal_4",
+    "name": "Terminal 4",
+    "floors": [
+      "T4_L0_Arrival",
+      "T4_L1_Mezzanine",
+      "T4_L2_Departure",
+      "T4_L3_CIP"
+    ]
+  }
+]

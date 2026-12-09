@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --color-surface: #0a0e17;
+  --color-panel: #121826;
+  --color-panel-2: #1a2233;
+  --color-border: #2a3548;
+  --color-ink: #e8eef8;
+  --color-muted: #8b9bb4;
+  --color-accent: #3d8bfd;
+  --color-status-ok: #3ecf8e;
+  --color-status-warn: #f0b429;
+  --color-status-crit: #f07178;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --color-surface: #f3f6fb;
+  --color-panel: #ffffff;
+  --color-panel-2: #e8eef8;
+  --color-border: #c9d4e5;
+  --color-ink: #0f172a;
+  --color-muted: #5b6b82;
+  --color-accent: #2563eb;
+  --color-status-ok: #059669;
+  --color-status-warn: #d97706;
+  --color-status-crit: #dc2626;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: 'IBM Plex Sans', Segoe UI, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}

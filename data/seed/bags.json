@@ -1,0 +1,5042 @@
+[
+  {
+    "id": "BAG_00001",
+    "tag": "MAA00000001",
+    "flightId": "FL_0001",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T20:13:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00002",
+    "tag": "MAA00000002",
+    "flightId": "FL_0001",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T11:23:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00003",
+    "tag": "MAA00000003",
+    "flightId": "FL_0001",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T11:21:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00004",
+    "tag": "MAA00000004",
+    "flightId": "FL_0001",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T09:35:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00005",
+    "tag": "MAA00000005",
+    "flightId": "FL_0002",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T15:53:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00006",
+    "tag": "MAA00000006",
+    "flightId": "FL_0002",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T14:47:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00007",
+    "tag": "MAA00000007",
+    "flightId": "FL_0002",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T18:08:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00008",
+    "tag": "MAA00000008",
+    "flightId": "FL_0003",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T12:57:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00009",
+    "tag": "MAA00000009",
+    "flightId": "FL_0003",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T15:42:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00010",
+    "tag": "MAA00000010",
+    "flightId": "FL_0003",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T18:39:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00011",
+    "tag": "MAA00000011",
+    "flightId": "FL_0004",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T08:14:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00012",
+    "tag": "MAA00000012",
+    "flightId": "FL_0004",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T07:03:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00013",
+    "tag": "MAA00000013",
+    "flightId": "FL_0004",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T08:29:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00014",
+    "tag": "MAA00000014",
+    "flightId": "FL_0005",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T13:38:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00015",
+    "tag": "MAA00000015",
+    "flightId": "FL_0005",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T20:36:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00016",
+    "tag": "MAA00000016",
+    "flightId": "FL_0005",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T15:45:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00017",
+    "tag": "MAA00000017",
+    "flightId": "FL_0006",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T20:50:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00018",
+    "tag": "MAA00000018",
+    "flightId": "FL_0006",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T19:53:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00019",
+    "tag": "MAA00000019",
+    "flightId": "FL_0006",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T10:45:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00020",
+    "tag": "MAA00000020",
+    "flightId": "FL_0006",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T08:52:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00021",
+    "tag": "MAA00000021",
+    "flightId": "FL_0007",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T11:04:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00022",
+    "tag": "MAA00000022",
+    "flightId": "FL_0007",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T20:24:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00023",
+    "tag": "MAA00000023",
+    "flightId": "FL_0007",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T08:30:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00024",
+    "tag": "MAA00000024",
+    "flightId": "FL_0007",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T17:27:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00025",
+    "tag": "MAA00000025",
+    "flightId": "FL_0008",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T11:03:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00026",
+    "tag": "MAA00000026",
+    "flightId": "FL_0008",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T09:32:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00027",
+    "tag": "MAA00000027",
+    "flightId": "FL_0008",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T10:42:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00028",
+    "tag": "MAA00000028",
+    "flightId": "FL_0009",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T15:23:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00029",
+    "tag": "MAA00000029",
+    "flightId": "FL_0009",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T08:41:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00030",
+    "tag": "MAA00000030",
+    "flightId": "FL_0009",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T13:30:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00031",
+    "tag": "MAA00000031",
+    "flightId": "FL_0009",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T14:25:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00032",
+    "tag": "MAA00000032",
+    "flightId": "FL_0010",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T10:30:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00033",
+    "tag": "MAA00000033",
+    "flightId": "FL_0010",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T17:45:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00034",
+    "tag": "MAA00000034",
+    "flightId": "FL_0010",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T19:53:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00035",
+    "tag": "MAA00000035",
+    "flightId": "FL_0010",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T20:06:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00036",
+    "tag": "MAA00000036",
+    "flightId": "FL_0011",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T17:09:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00037",
+    "tag": "MAA00000037",
+    "flightId": "FL_0011",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T06:06:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00038",
+    "tag": "MAA00000038",
+    "flightId": "FL_0011",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T19:09:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00039",
+    "tag": "MAA00000039",
+    "flightId": "FL_0012",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T18:16:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00040",
+    "tag": "MAA00000040",
+    "flightId": "FL_0012",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T16:16:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00041",
+    "tag": "MAA00000041",
+    "flightId": "FL_0012",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T06:47:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00042",
+    "tag": "MAA00000042",
+    "flightId": "FL_0013",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T20:33:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00043",
+    "tag": "MAA00000043",
+    "flightId": "FL_0013",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T19:49:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00044",
+    "tag": "MAA00000044",
+    "flightId": "FL_0013",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T08:46:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00045",
+    "tag": "MAA00000045",
+    "flightId": "FL_0013",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T15:54:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00046",
+    "tag": "MAA00000046",
+    "flightId": "FL_0014",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T14:13:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00047",
+    "tag": "MAA00000047",
+    "flightId": "FL_0014",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T06:36:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00048",
+    "tag": "MAA00000048",
+    "flightId": "FL_0014",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T15:30:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00049",
+    "tag": "MAA00000049",
+    "flightId": "FL_0015",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T06:49:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00050",
+    "tag": "MAA00000050",
+    "flightId": "FL_0015",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T18:54:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00051",
+    "tag": "MAA00000051",
+    "flightId": "FL_0015",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T08:08:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00052",
+    "tag": "MAA00000052",
+    "flightId": "FL_0015",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T09:59:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00053",
+    "tag": "MAA00000053",
+    "flightId": "FL_0015",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T08:13:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00054",
+    "tag": "MAA00000054",
+    "flightId": "FL_0015",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T19:47:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00055",
+    "tag": "MAA00000055",
+    "flightId": "FL_0015",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T11:14:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00056",
+    "tag": "MAA00000056",
+    "flightId": "FL_0016",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T11:51:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00057",
+    "tag": "MAA00000057",
+    "flightId": "FL_0016",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T11:47:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00058",
+    "tag": "MAA00000058",
+    "flightId": "FL_0016",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T20:33:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00059",
+    "tag": "MAA00000059",
+    "flightId": "FL_0017",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T11:25:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00060",
+    "tag": "MAA00000060",
+    "flightId": "FL_0017",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T19:39:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00061",
+    "tag": "MAA00000061",
+    "flightId": "FL_0017",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T19:03:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00062",
+    "tag": "MAA00000062",
+    "flightId": "FL_0018",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T19:08:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00063",
+    "tag": "MAA00000063",
+    "flightId": "FL_0018",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T16:35:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00064",
+    "tag": "MAA00000064",
+    "flightId": "FL_0018",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T17:54:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00065",
+    "tag": "MAA00000065",
+    "flightId": "FL_0019",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T08:51:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00066",
+    "tag": "MAA00000066",
+    "flightId": "FL_0019",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T14:10:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00067",
+    "tag": "MAA00000067",
+    "flightId": "FL_0019",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T08:05:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00068",
+    "tag": "MAA00000068",
+    "flightId": "FL_0020",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T15:17:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00069",
+    "tag": "MAA00000069",
+    "flightId": "FL_0020",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T14:59:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00070",
+    "tag": "MAA00000070",
+    "flightId": "FL_0020",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T12:27:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00071",
+    "tag": "MAA00000071",
+    "flightId": "FL_0021",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T09:06:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00072",
+    "tag": "MAA00000072",
+    "flightId": "FL_0021",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T15:02:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00073",
+    "tag": "MAA00000073",
+    "flightId": "FL_0021",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T17:13:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00074",
+    "tag": "MAA00000074",
+    "flightId": "FL_0021",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T11:39:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00075",
+    "tag": "MAA00000075",
+    "flightId": "FL_0021",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T15:22:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00076",
+    "tag": "MAA00000076",
+    "flightId": "FL_0022",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T17:51:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00077",
+    "tag": "MAA00000077",
+    "flightId": "FL_0022",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T06:36:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00078",
+    "tag": "MAA00000078",
+    "flightId": "FL_0022",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T13:03:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00079",
+    "tag": "MAA00000079",
+    "flightId": "FL_0023",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T15:25:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00080",
+    "tag": "MAA00000080",
+    "flightId": "FL_0023",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T08:20:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00081",
+    "tag": "MAA00000081",
+    "flightId": "FL_0023",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T18:31:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00082",
+    "tag": "MAA00000082",
+    "flightId": "FL_0024",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T14:25:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00083",
+    "tag": "MAA00000083",
+    "flightId": "FL_0024",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T08:09:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00084",
+    "tag": "MAA00000084",
+    "flightId": "FL_0024",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T17:42:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00085",
+    "tag": "MAA00000085",
+    "flightId": "FL_0025",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T06:17:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00086",
+    "tag": "MAA00000086",
+    "flightId": "FL_0025",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T07:59:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00087",
+    "tag": "MAA00000087",
+    "flightId": "FL_0025",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T15:34:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00088",
+    "tag": "MAA00000088",
+    "flightId": "FL_0025",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T12:55:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00089",
+    "tag": "MAA00000089",
+    "flightId": "FL_0026",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T11:04:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00090",
+    "tag": "MAA00000090",
+    "flightId": "FL_0026",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T20:55:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00091",
+    "tag": "MAA00000091",
+    "flightId": "FL_0026",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T17:55:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00092",
+    "tag": "MAA00000092",
+    "flightId": "FL_0027",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T14:15:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00093",
+    "tag": "MAA00000093",
+    "flightId": "FL_0027",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T08:00:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00094",
+    "tag": "MAA00000094",
+    "flightId": "FL_0027",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T15:27:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00095",
+    "tag": "MAA00000095",
+    "flightId": "FL_0028",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T07:40:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00096",
+    "tag": "MAA00000096",
+    "flightId": "FL_0028",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T06:29:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00097",
+    "tag": "MAA00000097",
+    "flightId": "FL_0028",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T19:47:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00098",
+    "tag": "MAA00000098",
+    "flightId": "FL_0029",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T19:13:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00099",
+    "tag": "MAA00000099",
+    "flightId": "FL_0029",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T12:55:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00100",
+    "tag": "MAA00000100",
+    "flightId": "FL_0029",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T14:44:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00101",
+    "tag": "MAA00000101",
+    "flightId": "FL_0029",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T11:22:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00102",
+    "tag": "MAA00000102",
+    "flightId": "FL_0029",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T15:45:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00103",
+    "tag": "MAA00000103",
+    "flightId": "FL_0030",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T07:49:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00104",
+    "tag": "MAA00000104",
+    "flightId": "FL_0030",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T08:18:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00105",
+    "tag": "MAA00000105",
+    "flightId": "FL_0030",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T09:25:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00106",
+    "tag": "MAA00000106",
+    "flightId": "FL_0031",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T14:27:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00107",
+    "tag": "MAA00000107",
+    "flightId": "FL_0031",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T07:09:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00108",
+    "tag": "MAA00000108",
+    "flightId": "FL_0031",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T20:57:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00109",
+    "tag": "MAA00000109",
+    "flightId": "FL_0032",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T07:39:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00110",
+    "tag": "MAA00000110",
+    "flightId": "FL_0032",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T16:46:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00111",
+    "tag": "MAA00000111",
+    "flightId": "FL_0032",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T19:36:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00112",
+    "tag": "MAA00000112",
+    "flightId": "FL_0032",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T12:27:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00113",
+    "tag": "MAA00000113",
+    "flightId": "FL_0033",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T08:51:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00114",
+    "tag": "MAA00000114",
+    "flightId": "FL_0033",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T19:50:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00115",
+    "tag": "MAA00000115",
+    "flightId": "FL_0033",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T18:50:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00116",
+    "tag": "MAA00000116",
+    "flightId": "FL_0033",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T15:06:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00117",
+    "tag": "MAA00000117",
+    "flightId": "FL_0033",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T17:37:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00118",
+    "tag": "MAA00000118",
+    "flightId": "FL_0034",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T09:09:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00119",
+    "tag": "MAA00000119",
+    "flightId": "FL_0034",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T17:00:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00120",
+    "tag": "MAA00000120",
+    "flightId": "FL_0034",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T12:03:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00121",
+    "tag": "MAA00000121",
+    "flightId": "FL_0035",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T07:26:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00122",
+    "tag": "MAA00000122",
+    "flightId": "FL_0035",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T12:00:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00123",
+    "tag": "MAA00000123",
+    "flightId": "FL_0035",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T20:14:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00124",
+    "tag": "MAA00000124",
+    "flightId": "FL_0035",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T13:22:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00125",
+    "tag": "MAA00000125",
+    "flightId": "FL_0036",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T10:26:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00126",
+    "tag": "MAA00000126",
+    "flightId": "FL_0036",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T09:29:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00127",
+    "tag": "MAA00000127",
+    "flightId": "FL_0036",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T15:23:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00128",
+    "tag": "MAA00000128",
+    "flightId": "FL_0037",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T06:59:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00129",
+    "tag": "MAA00000129",
+    "flightId": "FL_0037",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T09:10:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00130",
+    "tag": "MAA00000130",
+    "flightId": "FL_0037",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T14:33:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00131",
+    "tag": "MAA00000131",
+    "flightId": "FL_0038",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T18:50:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00132",
+    "tag": "MAA00000132",
+    "flightId": "FL_0038",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T16:10:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00133",
+    "tag": "MAA00000133",
+    "flightId": "FL_0038",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T19:17:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00134",
+    "tag": "MAA00000134",
+    "flightId": "FL_0038",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T13:15:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00135",
+    "tag": "MAA00000135",
+    "flightId": "FL_0039",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T07:34:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00136",
+    "tag": "MAA00000136",
+    "flightId": "FL_0039",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T12:38:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00137",
+    "tag": "MAA00000137",
+    "flightId": "FL_0039",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T18:01:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00138",
+    "tag": "MAA00000138",
+    "flightId": "FL_0039",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T13:27:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00139",
+    "tag": "MAA00000139",
+    "flightId": "FL_0040",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T20:09:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00140",
+    "tag": "MAA00000140",
+    "flightId": "FL_0040",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T14:44:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00141",
+    "tag": "MAA00000141",
+    "flightId": "FL_0040",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T10:06:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00142",
+    "tag": "MAA00000142",
+    "flightId": "FL_0041",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T14:40:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00143",
+    "tag": "MAA00000143",
+    "flightId": "FL_0041",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T20:36:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00144",
+    "tag": "MAA00000144",
+    "flightId": "FL_0041",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T13:51:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00145",
+    "tag": "MAA00000145",
+    "flightId": "FL_0042",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T13:37:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00146",
+    "tag": "MAA00000146",
+    "flightId": "FL_0042",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T14:35:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00147",
+    "tag": "MAA00000147",
+    "flightId": "FL_0042",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T20:35:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00148",
+    "tag": "MAA00000148",
+    "flightId": "FL_0042",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T19:18:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00149",
+    "tag": "MAA00000149",
+    "flightId": "FL_0042",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T15:18:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00150",
+    "tag": "MAA00000150",
+    "flightId": "FL_0042",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T14:51:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00151",
+    "tag": "MAA00000151",
+    "flightId": "FL_0043",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T08:15:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00152",
+    "tag": "MAA00000152",
+    "flightId": "FL_0043",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T11:19:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00153",
+    "tag": "MAA00000153",
+    "flightId": "FL_0043",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T11:08:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00154",
+    "tag": "MAA00000154",
+    "flightId": "FL_0044",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T09:02:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00155",
+    "tag": "MAA00000155",
+    "flightId": "FL_0044",
+    "status": "OnBelt",
+    "beltId": "BELT_T1_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T06:55:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00156",
+    "tag": "MAA00000156",
+    "flightId": "FL_0044",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T15:08:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00157",
+    "tag": "MAA00000157",
+    "flightId": "FL_0045",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T18:02:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00158",
+    "tag": "MAA00000158",
+    "flightId": "FL_0045",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T17:31:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00159",
+    "tag": "MAA00000159",
+    "flightId": "FL_0045",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T15:23:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00160",
+    "tag": "MAA00000160",
+    "flightId": "FL_0046",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T19:54:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00161",
+    "tag": "MAA00000161",
+    "flightId": "FL_0046",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T17:17:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00162",
+    "tag": "MAA00000162",
+    "flightId": "FL_0046",
+    "status": "OnBelt",
+    "beltId": "BELT_T2_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T08:36:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00163",
+    "tag": "MAA00000163",
+    "flightId": "FL_0047",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T18:05:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00164",
+    "tag": "MAA00000164",
+    "flightId": "FL_0047",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T13:44:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00165",
+    "tag": "MAA00000165",
+    "flightId": "FL_0047",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T17:53:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00166",
+    "tag": "MAA00000166",
+    "flightId": "FL_0048",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T06:53:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00167",
+    "tag": "MAA00000167",
+    "flightId": "FL_0048",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T19:14:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00168",
+    "tag": "MAA00000168",
+    "flightId": "FL_0048",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T19:20:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00169",
+    "tag": "MAA00000169",
+    "flightId": "FL_0048",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T09:33:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00170",
+    "tag": "MAA00000170",
+    "flightId": "FL_0049",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T20:31:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00171",
+    "tag": "MAA00000171",
+    "flightId": "FL_0049",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T11:34:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00172",
+    "tag": "MAA00000172",
+    "flightId": "FL_0049",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T06:30:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00173",
+    "tag": "MAA00000173",
+    "flightId": "FL_0049",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T09:20:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00174",
+    "tag": "MAA00000174",
+    "flightId": "FL_0049",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T16:21:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00175",
+    "tag": "MAA00000175",
+    "flightId": "FL_0049",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T08:05:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00176",
+    "tag": "MAA00000176",
+    "flightId": "FL_0050",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T18:49:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00177",
+    "tag": "MAA00000177",
+    "flightId": "FL_0050",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T06:49:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00178",
+    "tag": "MAA00000178",
+    "flightId": "FL_0050",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T18:09:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00179",
+    "tag": "MAA00000179",
+    "flightId": "FL_0050",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T15:45:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00180",
+    "tag": "MAA00000180",
+    "flightId": "FL_0051",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T20:16:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00181",
+    "tag": "MAA00000181",
+    "flightId": "FL_0051",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T16:03:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00182",
+    "tag": "MAA00000182",
+    "flightId": "FL_0051",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T16:44:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00183",
+    "tag": "MAA00000183",
+    "flightId": "FL_0052",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T09:32:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00184",
+    "tag": "MAA00000184",
+    "flightId": "FL_0052",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T15:28:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00185",
+    "tag": "MAA00000185",
+    "flightId": "FL_0052",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T16:03:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00186",
+    "tag": "MAA00000186",
+    "flightId": "FL_0053",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T14:23:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00187",
+    "tag": "MAA00000187",
+    "flightId": "FL_0053",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T06:08:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00188",
+    "tag": "MAA00000188",
+    "flightId": "FL_0053",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T11:51:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00189",
+    "tag": "MAA00000189",
+    "flightId": "FL_0054",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T15:21:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00190",
+    "tag": "MAA00000190",
+    "flightId": "FL_0054",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T06:25:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00191",
+    "tag": "MAA00000191",
+    "flightId": "FL_0054",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T17:48:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00192",
+    "tag": "MAA00000192",
+    "flightId": "FL_0055",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T17:58:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00193",
+    "tag": "MAA00000193",
+    "flightId": "FL_0055",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T15:03:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00194",
+    "tag": "MAA00000194",
+    "flightId": "FL_0055",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T18:48:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00195",
+    "tag": "MAA00000195",
+    "flightId": "FL_0055",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T13:04:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00196",
+    "tag": "MAA00000196",
+    "flightId": "FL_0055",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T06:05:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00197",
+    "tag": "MAA00000197",
+    "flightId": "FL_0056",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T10:40:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00198",
+    "tag": "MAA00000198",
+    "flightId": "FL_0056",
+    "status": "OnBelt",
+    "beltId": "BELT_T1_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T14:34:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00199",
+    "tag": "MAA00000199",
+    "flightId": "FL_0056",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T12:24:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00200",
+    "tag": "MAA00000200",
+    "flightId": "FL_0057",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T13:56:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00201",
+    "tag": "MAA00000201",
+    "flightId": "FL_0057",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T10:35:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00202",
+    "tag": "MAA00000202",
+    "flightId": "FL_0057",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T18:32:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00203",
+    "tag": "MAA00000203",
+    "flightId": "FL_0058",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T13:34:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00204",
+    "tag": "MAA00000204",
+    "flightId": "FL_0058",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T06:46:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00205",
+    "tag": "MAA00000205",
+    "flightId": "FL_0058",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T09:08:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00206",
+    "tag": "MAA00000206",
+    "flightId": "FL_0059",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T09:34:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00207",
+    "tag": "MAA00000207",
+    "flightId": "FL_0059",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T09:45:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00208",
+    "tag": "MAA00000208",
+    "flightId": "FL_0059",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T08:15:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00209",
+    "tag": "MAA00000209",
+    "flightId": "FL_0060",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T15:22:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00210",
+    "tag": "MAA00000210",
+    "flightId": "FL_0060",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T10:42:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00211",
+    "tag": "MAA00000211",
+    "flightId": "FL_0060",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T11:21:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00212",
+    "tag": "MAA00000212",
+    "flightId": "FL_0061",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T07:16:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00213",
+    "tag": "MAA00000213",
+    "flightId": "FL_0061",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T18:03:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00214",
+    "tag": "MAA00000214",
+    "flightId": "FL_0061",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T07:11:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00215",
+    "tag": "MAA00000215",
+    "flightId": "FL_0062",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T13:52:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00216",
+    "tag": "MAA00000216",
+    "flightId": "FL_0062",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T08:04:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00217",
+    "tag": "MAA00000217",
+    "flightId": "FL_0062",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T10:05:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00218",
+    "tag": "MAA00000218",
+    "flightId": "FL_0062",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T08:55:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00219",
+    "tag": "MAA00000219",
+    "flightId": "FL_0063",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T19:25:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00220",
+    "tag": "MAA00000220",
+    "flightId": "FL_0063",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T07:27:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00221",
+    "tag": "MAA00000221",
+    "flightId": "FL_0063",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T09:30:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00222",
+    "tag": "MAA00000222",
+    "flightId": "FL_0064",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T12:22:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00223",
+    "tag": "MAA00000223",
+    "flightId": "FL_0064",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T14:17:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00224",
+    "tag": "MAA00000224",
+    "flightId": "FL_0064",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T06:38:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00225",
+    "tag": "MAA00000225",
+    "flightId": "FL_0065",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T13:26:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00226",
+    "tag": "MAA00000226",
+    "flightId": "FL_0065",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T06:29:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00227",
+    "tag": "MAA00000227",
+    "flightId": "FL_0065",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T13:30:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00228",
+    "tag": "MAA00000228",
+    "flightId": "FL_0065",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T07:14:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00229",
+    "tag": "MAA00000229",
+    "flightId": "FL_0066",
+    "status": "OnBelt",
+    "beltId": "BELT_T2_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T08:41:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00230",
+    "tag": "MAA00000230",
+    "flightId": "FL_0066",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T13:15:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00231",
+    "tag": "MAA00000231",
+    "flightId": "FL_0066",
+    "status": "OnBelt",
+    "beltId": "BELT_T2_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T11:13:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00232",
+    "tag": "MAA00000232",
+    "flightId": "FL_0066",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T14:23:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00233",
+    "tag": "MAA00000233",
+    "flightId": "FL_0067",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T06:42:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00234",
+    "tag": "MAA00000234",
+    "flightId": "FL_0067",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T08:45:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00235",
+    "tag": "MAA00000235",
+    "flightId": "FL_0067",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T20:23:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00236",
+    "tag": "MAA00000236",
+    "flightId": "FL_0068",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T19:36:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00237",
+    "tag": "MAA00000237",
+    "flightId": "FL_0068",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T11:56:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00238",
+    "tag": "MAA00000238",
+    "flightId": "FL_0068",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T08:00:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00239",
+    "tag": "MAA00000239",
+    "flightId": "FL_0069",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T20:15:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00240",
+    "tag": "MAA00000240",
+    "flightId": "FL_0069",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T06:22:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00241",
+    "tag": "MAA00000241",
+    "flightId": "FL_0069",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T11:17:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00242",
+    "tag": "MAA00000242",
+    "flightId": "FL_0070",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T16:57:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00243",
+    "tag": "MAA00000243",
+    "flightId": "FL_0070",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T17:51:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00244",
+    "tag": "MAA00000244",
+    "flightId": "FL_0070",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T06:25:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00245",
+    "tag": "MAA00000245",
+    "flightId": "FL_0071",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T14:44:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00246",
+    "tag": "MAA00000246",
+    "flightId": "FL_0071",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T09:44:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00247",
+    "tag": "MAA00000247",
+    "flightId": "FL_0071",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T07:28:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00248",
+    "tag": "MAA00000248",
+    "flightId": "FL_0072",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T15:11:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00249",
+    "tag": "MAA00000249",
+    "flightId": "FL_0072",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T11:52:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00250",
+    "tag": "MAA00000250",
+    "flightId": "FL_0072",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T08:56:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00251",
+    "tag": "MAA00000251",
+    "flightId": "FL_0073",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T19:05:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00252",
+    "tag": "MAA00000252",
+    "flightId": "FL_0073",
+    "status": "OnBelt",
+    "beltId": "BELT_T2_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T18:02:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00253",
+    "tag": "MAA00000253",
+    "flightId": "FL_0073",
+    "status": "OnBelt",
+    "beltId": "BELT_T2_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T06:57:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00254",
+    "tag": "MAA00000254",
+    "flightId": "FL_0074",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T19:14:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00255",
+    "tag": "MAA00000255",
+    "flightId": "FL_0074",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T07:14:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00256",
+    "tag": "MAA00000256",
+    "flightId": "FL_0074",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T18:38:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00257",
+    "tag": "MAA00000257",
+    "flightId": "FL_0075",
+    "status": "OnBelt",
+    "beltId": "BELT_T1_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T15:34:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00258",
+    "tag": "MAA00000258",
+    "flightId": "FL_0075",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T10:59:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00259",
+    "tag": "MAA00000259",
+    "flightId": "FL_0075",
+    "status": "Collected",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Collected",
+        "at": "2026-12-09T16:34:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00260",
+    "tag": "MAA00000260",
+    "flightId": "FL_0075",
+    "status": "OnBelt",
+    "beltId": "BELT_T1_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T18:16:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00261",
+    "tag": "MAA00000261",
+    "flightId": "FL_0075",
+    "status": "Sorting",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Sorting",
+        "at": "2026-12-09T10:19:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00262",
+    "tag": "MAA00000262",
+    "flightId": "FL_0075",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T07:19:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00263",
+    "tag": "MAA00000263",
+    "flightId": "FL_0075",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T11:11:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00264",
+    "tag": "MAA00000264",
+    "flightId": "FL_0075",
+    "status": "CheckedIn",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T10:25:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00265",
+    "tag": "MAA00000265",
+    "flightId": "FL_0076",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T18:46:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00266",
+    "tag": "MAA00000266",
+    "flightId": "FL_0076",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T20:43:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00267",
+    "tag": "MAA00000267",
+    "flightId": "FL_0076",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T07:25:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00268",
+    "tag": "MAA00000268",
+    "flightId": "FL_0076",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T10:33:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00269",
+    "tag": "MAA00000269",
+    "flightId": "FL_0077",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T16:05:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00270",
+    "tag": "MAA00000270",
+    "flightId": "FL_0077",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T09:18:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00271",
+    "tag": "MAA00000271",
+    "flightId": "FL_0077",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T16:13:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00272",
+    "tag": "MAA00000272",
+    "flightId": "FL_0078",
+    "status": "OnBelt",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T14:13:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00273",
+    "tag": "MAA00000273",
+    "flightId": "FL_0078",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T13:59:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00274",
+    "tag": "MAA00000274",
+    "flightId": "FL_0078",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T15:15:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00275",
+    "tag": "MAA00000275",
+    "flightId": "FL_0079",
+    "status": "Screening",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Screening",
+        "at": "2026-12-09T18:00:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00276",
+    "tag": "MAA00000276",
+    "flightId": "FL_0079",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T09:28:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00277",
+    "tag": "MAA00000277",
+    "flightId": "FL_0079",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T09:47:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00278",
+    "tag": "MAA00000278",
+    "flightId": "FL_0080",
+    "status": "Mishandled",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Mishandled",
+        "at": "2026-12-09T13:00:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00279",
+    "tag": "MAA00000279",
+    "flightId": "FL_0080",
+    "status": "OnBelt",
+    "beltId": "BELT_T4_01",
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "OnBelt",
+        "at": "2026-12-09T14:08:00+05:30"
+      }
+    ]
+  },
+  {
+    "id": "BAG_00280",
+    "tag": "MAA00000280",
+    "flightId": "FL_0080",
+    "status": "Loaded",
+    "beltId": null,
+    "history": [
+      {
+        "status": "CheckedIn",
+        "at": "2026-12-09T05:00:00+05:30",
+        "note": "Synthetic check-in"
+      },
+      {
+        "status": "Loaded",
+        "at": "2026-12-09T13:15:00+05:30"
+      }
+    ]
+  }
+]

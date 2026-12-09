@@ -1,0 +1,442 @@
+[
+  {
+    "id": "VEH_001",
+    "kind": "pushback",
+    "label": "pushback 1",
+    "status": "Busy",
+    "position": [
+      438.9980969950557,
+      0,
+      -77.93709286488593
+    ]
+  },
+  {
+    "id": "VEH_002",
+    "kind": "belt_loader",
+    "label": "belt loader 2",
+    "status": "Maintenance",
+    "position": [
+      484.11594051867723,
+      0,
+      -292.5107846967876
+    ]
+  },
+  {
+    "id": "VEH_003",
+    "kind": "pushback",
+    "label": "pushback 3",
+    "status": "Busy",
+    "position": [
+      -3.820156678557396,
+      0,
+      178.8358438294381
+    ]
+  },
+  {
+    "id": "VEH_004",
+    "kind": "tug",
+    "label": "tug 4",
+    "status": "Maintenance",
+    "position": [
+      470.60540597885847,
+      0,
+      -254.94234953075647
+    ]
+  },
+  {
+    "id": "VEH_005",
+    "kind": "belt_loader",
+    "label": "belt loader 5",
+    "status": "Maintenance",
+    "position": [
+      83.08661375194788,
+      0,
+      -39.23177937977016
+    ]
+  },
+  {
+    "id": "VEH_006",
+    "kind": "pushback",
+    "label": "pushback 6",
+    "status": "Idle",
+    "position": [
+      52.27628629654646,
+      0,
+      -176.78738762624562
+    ]
+  },
+  {
+    "id": "VEH_007",
+    "kind": "belt_loader",
+    "label": "belt loader 7",
+    "status": "Busy",
+    "position": [
+      227.56965309381485,
+      0,
+      -171.001119306311
+    ]
+  },
+  {
+    "id": "VEH_008",
+    "kind": "tug",
+    "label": "tug 8",
+    "status": "Idle",
+    "position": [
+      591.864031739533,
+      0,
+      154.4256243854761
+    ]
+  },
+  {
+    "id": "VEH_009",
+    "kind": "tug",
+    "label": "tug 9",
+    "status": "EnRoute",
+    "position": [
+      429.0051579475403,
+      0,
+      9.686542674899101
+    ]
+  },
+  {
+    "id": "VEH_010",
+    "kind": "fuel_truck",
+    "label": "fuel truck 10",
+    "status": "Idle",
+    "position": [
+      428.2590549439192,
+      0,
+      151.846321253106
+    ]
+  },
+  {
+    "id": "VEH_011",
+    "kind": "belt_loader",
+    "label": "belt loader 11",
+    "status": "EnRoute",
+    "position": [
+      81.66461065411568,
+      0,
+      -313.06001846678555
+    ]
+  },
+  {
+    "id": "VEH_012",
+    "kind": "pushback",
+    "label": "pushback 12",
+    "status": "Idle",
+    "position": [
+      257.74494372308254,
+      0,
+      -334.1908625792712
+    ]
+  },
+  {
+    "id": "VEH_013",
+    "kind": "pushback",
+    "label": "pushback 13",
+    "status": "EnRoute",
+    "position": [
+      122.1922978758812,
+      0,
+      102.68896520137787
+    ]
+  },
+  {
+    "id": "VEH_014",
+    "kind": "fuel_truck",
+    "label": "fuel truck 14",
+    "status": "EnRoute",
+    "position": [
+      405.00485971570015,
+      0,
+      -64.55882941372693
+    ]
+  },
+  {
+    "id": "VEH_015",
+    "kind": "tug",
+    "label": "tug 15",
+    "status": "EnRoute",
+    "position": [
+      258.46827793866396,
+      0,
+      -257.24186641164124
+    ]
+  },
+  {
+    "id": "VEH_016",
+    "kind": "belt_loader",
+    "label": "belt loader 16",
+    "status": "Busy",
+    "position": [
+      203.71035635471344,
+      0,
+      -232.2080540470779
+    ]
+  },
+  {
+    "id": "VEH_017",
+    "kind": "bus",
+    "label": "bus 17",
+    "status": "EnRoute",
+    "position": [
+      -158.30348320305347,
+      0,
+      -302.959125675261
+    ]
+  },
+  {
+    "id": "VEH_018",
+    "kind": "fuel_truck",
+    "label": "fuel truck 18",
+    "status": "EnRoute",
+    "position": [
+      -181.43632262945175,
+      0,
+      -80.74666238389909
+    ]
+  },
+  {
+    "id": "VEH_019",
+    "kind": "pushback",
+    "label": "pushback 19",
+    "status": "Maintenance",
+    "position": [
+      370.72022538632154,
+      0,
+      -200.29526823200285
+    ]
+  },
+  {
+    "id": "VEH_020",
+    "kind": "tug",
+    "label": "tug 20",
+    "status": "EnRoute",
+    "position": [
+      310.0014928728342,
+      0,
+      74.85559494234622
+    ]
+  },
+  {
+    "id": "VEH_021",
+    "kind": "tug",
+    "label": "tug 21",
+    "status": "Maintenance",
+    "position": [
+      38.963876850903034,
+      0,
+      -267.3170303925872
+    ]
+  },
+  {
+    "id": "VEH_022",
+    "kind": "belt_loader",
+    "label": "belt loader 22",
+    "status": "Busy",
+    "position": [
+      28.11451032757759,
+      0,
+      -168.528390256688
+    ]
+  },
+  {
+    "id": "VEH_023",
+    "kind": "pushback",
+    "label": "pushback 23",
+    "status": "EnRoute",
+    "position": [
+      -59.1555193066597,
+      0,
+      -387.9142325837165
+    ]
+  },
+  {
+    "id": "VEH_024",
+    "kind": "belt_loader",
+    "label": "belt loader 24",
+    "status": "Busy",
+    "position": [
+      -50.306795351207256,
+      0,
+      62.14437494054437
+    ]
+  },
+  {
+    "id": "VEH_025",
+    "kind": "belt_loader",
+    "label": "belt loader 25",
+    "status": "Idle",
+    "position": [
+      -182.36051611602306,
+      0,
+      -84.5400142017752
+    ]
+  },
+  {
+    "id": "VEH_026",
+    "kind": "belt_loader",
+    "label": "belt loader 26",
+    "status": "EnRoute",
+    "position": [
+      468.0061489343643,
+      0,
+      -179.35980488546193
+    ]
+  },
+  {
+    "id": "VEH_027",
+    "kind": "fuel_truck",
+    "label": "fuel truck 27",
+    "status": "Busy",
+    "position": [
+      0.8238429203629494,
+      0,
+      -363.51001779548824
+    ]
+  },
+  {
+    "id": "VEH_028",
+    "kind": "bus",
+    "label": "bus 28",
+    "status": "Idle",
+    "position": [
+      196.97305653244257,
+      0,
+      -170.74347021989524
+    ]
+  },
+  {
+    "id": "VEH_029",
+    "kind": "belt_loader",
+    "label": "belt loader 29",
+    "status": "Idle",
+    "position": [
+      289.41854778677225,
+      0,
+      73.36279028095305
+    ]
+  },
+  {
+    "id": "VEH_030",
+    "kind": "bus",
+    "label": "bus 30",
+    "status": "Busy",
+    "position": [
+      503.73557433485985,
+      0,
+      78.14261526800692
+    ]
+  },
+  {
+    "id": "VEH_031",
+    "kind": "bus",
+    "label": "bus 31",
+    "status": "Maintenance",
+    "position": [
+      207.33691938221455,
+      0,
+      138.98486429825425
+    ]
+  },
+  {
+    "id": "VEH_032",
+    "kind": "bus",
+    "label": "bus 32",
+    "status": "Idle",
+    "position": [
+      -147.56207522004843,
+      0,
+      -268.6008647084236
+    ]
+  },
+  {
+    "id": "VEH_033",
+    "kind": "tug",
+    "label": "tug 33",
+    "status": "Maintenance",
+    "position": [
+      251.59981790930033,
+      0,
+      -259.22924680635333
+    ]
+  },
+  {
+    "id": "VEH_034",
+    "kind": "belt_loader",
+    "label": "belt loader 34",
+    "status": "Maintenance",
+    "position": [
+      -169.11102272570133,
+      0,
+      -91.79430259391665
+    ]
+  },
+  {
+    "id": "VEH_035",
+    "kind": "pushback",
+    "label": "pushback 35",
+    "status": "Busy",
+    "position": [
+      30.68576194345951,
+      0,
+      -395.16567015089095
+    ]
+  },
+  {
+    "id": "VEH_036",
+    "kind": "fuel_truck",
+    "label": "fuel truck 36",
+    "status": "EnRoute",
+    "position": [
+      0.5881911143660545,
+      0,
+      11.066843196749687
+    ]
+  },
+  {
+    "id": "VEH_037",
+    "kind": "fuel_truck",
+    "label": "fuel truck 37",
+    "status": "Idle",
+    "position": [
+      350.845124386251,
+      0,
+      -383.6833582725376
+    ]
+  },
+  {
+    "id": "VEH_038",
+    "kind": "fuel_truck",
+    "label": "fuel truck 38",
+    "status": "Maintenance",
+    "position": [
+      -94.81567591428757,
+      0,
+      54.515920067206025
+    ]
+  },
+  {
+    "id": "VEH_039",
+    "kind": "belt_loader",
+    "label": "belt loader 39",
+    "status": "Idle",
+    "position": [
+      554.840862378478,
+      0,
+      22.82214192673564
+    ]
+  },
+  {
+    "id": "VEH_040",
+    "kind": "pushback",
+    "label": "pushback 40",
+    "status": "Maintenance",
+    "position": [
+      353.1831430271268,
+      0,
+      -62.14282098226249
+    ]
+  }
+]

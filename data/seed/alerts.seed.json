@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ALT_SEED_001",
+    "severity": "Warning",
+    "area": "T2 Security",
+    "type": "equipment_down",
+    "message": "X-ray lane 2 down — longer security wait possible",
+    "locationRef": "XRAY_T2_02",
+    "createdAt": "2026-12-09T08:15:00+05:30",
+    "acknowledged": false,
+    "resolved": false,
+    "note": null
+  },
+  {
+    "id": "ALT_SEED_002",
+    "severity": "Info",
+    "area": "Airside",
+    "type": "weather",
+    "message": "Afternoon rain expected; visibility may drop after 15:00 IST",
+    "locationRef": "Runway_07_25",
+    "createdAt": "2026-12-09T07:00:00+05:30",
+    "acknowledged": false,
+    "resolved": false,
+    "note": null
+  }
+]

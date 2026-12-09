@@ -1,0 +1,54 @@
+{
+  "appName": "MAA Ops",
+  "airportName": "Chennai International Airport",
+  "subtitle": "Digital twin · offline simulation",
+  "loadingModule": "Loading module…",
+  "nav": {
+    "overview": "Overview",
+    "scene3d": "3D View",
+    "flights": "Flights",
+    "terminal": "Terminal",
+    "queues": "Queues",
+    "baggage": "Baggage",
+    "resources": "Resources",
+    "alerts": "Alerts",
+    "weather": "Weather",
+    "settings": "Settings"
+  },
+  "navShort": {
+    "overview": "Home",
+    "scene3d": "3D",
+    "flights": "Flights",
+    "terminal": "Term",
+    "queues": "Queue",
+    "baggage": "Bags",
+    "resources": "Res",
+    "alerts": "Alert",
+    "weather": "Wx",
+    "settings": "Set"
+  },
+  "clock": {
+    "play": "Play simulation",
+    "pause": "Pause simulation",
+    "playShort": "Play",
+    "pauseShort": "Pause",
+    "jump0900": "Jump to 09:00 IST",
+    "alerts": "Alerts",
+    "openAlerts": "Open alerts",
+    "openWeather": "Open weather"
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Theme",
+    "themeDark": "Dark control room",
+    "themeLight": "Light",
+    "graphics": "Graphics",
+    "graphicsLow": "Low (phones)",
+    "graphicsMedium": "Medium",
+    "graphicsHigh": "High",
+    "language": "Language",
+    "languageEn": "English",
+    "languageTa": "Tamil",
+    "note": "Labels switch between English and Tamil. Flight data stays in the original codes."
+  }
+}

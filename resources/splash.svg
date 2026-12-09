@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#0a0e17"/>
+  <defs>
+    <radialGradient id="g" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#152033"/>
+      <stop offset="100%" stop-color="#0a0e17"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#g)"/>
+  <g transform="translate(520 220)">
+    <path
+      d="M40 160h160M56 128h128M72 96h96M104 48l16-24 16 24"
+      stroke="#3d8bfd"
+      stroke-width="14"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <circle cx="120" cy="144" r="14" fill="#3d8bfd"/>
+  </g>
+  <text
+    x="640"
+    y="460"
+    text-anchor="middle"
+    fill="#e8eef8"
+    font-family="Segoe UI, system-ui, sans-serif"
+    font-size="42"
+    font-weight="600"
+  >MAA Ops</text>
+  <text
+    x="640"
+    y="510"
+    text-anchor="middle"
+    fill="#8b9bb4"
+    font-family="Segoe UI, system-ui, sans-serif"
+    font-size="20"
+  >Chennai Airport Operations</text>
+</svg>
